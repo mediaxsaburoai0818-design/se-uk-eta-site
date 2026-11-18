@@ -3,9 +3,9 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "Momsåterbäring i Storbritannien (VAT refund): vad som gäller (2026)",
+  title: "Moms i England 2026: 20 % (VAT) – momsåterbäring för turister (VAT refund)",
   description:
-    "Sedan 1 jan 2021 återbetalas i regel ingen moms på varor resenärer tar med hem från England, Skottland och Wales. Skickas varan utomlands kan den bli momsfri.",
+    "Momsen i England och UK heter VAT och är 20 %. Turister får i regel inte tillbaka momsen på varor de tar med hem. Skickas varan utomlands kan den bli momsfri.",
   alternates: { canonical: "https://eta-se.com/uk-entry/vat-refund/" },
 };
 
@@ -52,7 +52,7 @@ export default function VatRefund() {
             Momsåterbäring (VAT refund) vid shopping i Storbritannien
           </h1>
           <p className="text-white/85 leading-relaxed max-w-2xl">
-            En vanlig missuppfattning: sedan 2021 återbetalas i Storbritannien i regel inte momsen på varor som resenärer tar med sig hem. Här går vi igenom vad som faktiskt gäller, det undantag som finns när butiken skickar varan utomlands, och varför Nordirland behandlas separat.
+            Momsen i Storbritannien heter VAT och är 20 % på de flesta varor och tjänster (GOV.UK). En vanlig missuppfattning: sedan 2021 återbetalas i Storbritannien i regel inte momsen på varor som resenärer tar med sig hem. Här går vi igenom vad som faktiskt gäller, det undantag som finns när butiken skickar varan utomlands, och varför Nordirland behandlas separat.
           </p>
         </div>
       </section>
