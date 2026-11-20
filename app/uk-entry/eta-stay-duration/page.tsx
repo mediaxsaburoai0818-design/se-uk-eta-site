@@ -3,9 +3,9 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "Med ETA får du stanna upp till 6 månader per besök i Storbritannien | 2026",
+  title: "Hur länge får man stanna i England med ETA? 6 månader per besök (2026)",
   description:
-    "Med en UK ETA får du vistas upp till 6 månader per besök. Tillståndet gäller i 2 år och tillåter flera inresor – vad du får och inte får göra.",
+    "Med en UK ETA får du stanna i Storbritannien upp till 6 månader per besök. ETA:n gäller i 2 år eller tills passet går ut – flera inresor är tillåtna.",
   alternates: { canonical: "https://eta-se.com/uk-entry/eta-stay-duration/" },
 };
 
@@ -52,7 +52,7 @@ export default function EtaStayDuration() {
             Hur länge får man stanna med en ETA?
           </h1>
           <p className="text-white/85 leading-relaxed max-w-2xl">
-            En UK ETA ger dig rätt att besöka Storbritannien i upp till 6 månader per besök. Här går vi igenom hur länge tillståndet gäller, hur många gånger du får resa in, hur det fungerar utan inresestämpel i passet och när du behöver ansöka om ett nytt ETA.
+            Med en UK ETA får du stanna i England och resten av Storbritannien i upp till 6 månader per besök. Själva ETA:n gäller i 2 år eller tills passet går ut, det som kommer först (GOV.UK). Här går vi igenom hur länge tillståndet gäller, hur många gånger du får resa in, hur det fungerar utan inresestämpel i passet och när du behöver ansöka om ett nytt ETA.
           </p>
         </div>
       </section>
