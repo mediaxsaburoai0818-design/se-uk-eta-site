@@ -4,9 +4,9 @@ import Breadcrumb from "@/components/Breadcrumb";
 import { JsonLd, pageLd, str } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
-  title: "Dokument som krävs för UK ETA 2026 - pass, foto, krav",
+  title: "Dokument för UK ETA 2026: pass, e-post, betalkort och foto av ansiktet",
   description:
-    "Dokument som krävs för UK ETA-ansökan: biometriskt pass, digitalt foto, betalkortsuppgifter. Fullständig lista och tekniska krav.",
+    "För att ansöka om UK ETA (£20) kräver GOV.UK: passet du reser med, e-postadress, betal- eller kreditkort, Apple Pay eller Google Pay och ett foto av ansiktet.",
 };
 
 export default function RequiredDocuments() {
@@ -27,7 +27,7 @@ export default function RequiredDocuments() {
             Dokument som krävs för UK ETA-ansökan
           </h1>
           <p className="text-white/85 leading-relaxed">
-            För att lämna in en UK ETA-ansökan behöver du förbereda några
+            Enligt GOV.UK behöver du passet du ska resa med, en e-postadress, ett kredit- eller betalkort, Apple Pay eller Google Pay samt ett foto av ditt ansikte; ansökan kostar £20. För att lämna in en UK ETA-ansökan behöver du förbereda några
             dokument och uppgifter. Nedan finns en komplett lista.
           </p>
         </div>
@@ -38,11 +38,11 @@ export default function RequiredDocuments() {
           <h2 className="heading-band mb-6">Obligatoriska dokument</h2>
           <div className="space-y-4">
             <div className="border border-gray-200 rounded p-4 bg-white">
-              <h3 className="font-bold text-[#022444] mb-2">1. Biometriskt pass (e-pass)</h3>
+              <h3 className="font-bold text-[#022444] mb-2">1. Passet du ska resa med</h3>
               <ul className="list-disc list-inside space-y-1 text-sm text-gray-600">
                 <li>Måste vara giltigt under hela den planerade vistelsen i UK</li>
-                <li>Måste innehålla ett biometriskt chip (symbol på omslaget)</li>
-                <li>Provisoriskt pass accepteras inte</li>
+                <li>I appen UK ETA skannar du passet med telefonens kamera; online laddar du upp ett foto av passet</li>
+                <li>ETA:n gäller i 2 år eller tills passet går ut, det som kommer först</li>
                 <li>ETA är kopplad till ett specifikt pass</li>
               </ul>
             </div>
@@ -108,7 +108,7 @@ export default function RequiredDocuments() {
           <h2 className="heading-band mb-6">Dokument för barn</h2>
           <p className="text-gray-600 leading-relaxed mb-4">
             Varje barn som reser till Storbritannien måste ha en egen UK ETA,
-            oavsett ålder. Ett separat biometriskt pass för barnet krävs.
+            oavsett ålder. Du behöver barnets pass och ett foto av barnets ansikte.
             Ansökan för barnets räkning kan lämnas in av en förälder eller
             vårdnadshavare.
           </p>
