@@ -8,7 +8,7 @@ const hu: LangContent = {
   label: "Magyar",
   siteName: "UK ETA útmutató",
   tagline: "Az Egyesült Királyságba szóló utazási engedély, lépésről lépésre",
-  homeTitle: `UK ETA: ${F.fee} és a válasz általában 1 napon belül | Magyar útmutató 2026`,
+  homeTitle: `UK ETA igénylés: ${F.fee}, a válasz általában 1 napon belül | Magyar útmutató 2026`,
   homeDescription:
     `Magyar nyelvű útmutató az UK ETA-hoz: ${F.fee}-ba kerül, ${F.validYears} évig érvényes, és utazásonként legfeljebb ${F.staySixMonths} hónap tartózkodásra jogosít. Igénylés a GOV.UK oldalán.`,
   homeLead:
