@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: "Vad kostar en UK ETA-ans\u00f6kan?",
-    a: "Avgiften f\u00f6r UK ETA \u00e4r \u00a320 (cirka 250 kr). Avgiften tas ut vid ans\u00f6kan och \u00e5terbetalas inte. Se upp f\u00f6r falska webbplatser som tar \u00a350-150 f\u00f6r samma tj\u00e4nst.",
+    a: "Avgiften f\u00f6r UK ETA \u00e4r \u00a320. Avgiften tas ut vid ans\u00f6kan och \u00e5terbetalas inte. Se upp f\u00f6r falska webbplatser som tar \u00a350-150 f\u00f6r samma tj\u00e4nst.",
   },
   {
     q: "Hur lång tid tar handläggningen av en UK ETA-ansökan?",
