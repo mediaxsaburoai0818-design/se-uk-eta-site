@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "Vad kostar UK ETA och hur länge är den giltig?",
-    a: "Avgiften för UK ETA är £20 (cirka 250 kr). Auktorisationen är giltig i 2 år från utfärdandet och tillåter flera inresor till UK, var och en upp till 6 månader.",
+    a: "Avgiften för UK ETA är £20. Auktorisationen är giltig i 2 år från utfärdandet och tillåter flera inresor till UK, var och en upp till 6 månader.",
   },
   {
     q: "Vad är skillnaden mellan UK ETA och ett visum?",

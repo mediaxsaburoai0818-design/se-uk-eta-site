@@ -113,7 +113,7 @@ export default function PolishCommunity() {
           </p>
           <ul className="list-disc list-inside space-y-2 text-gray-600">
             <li>Lämna in UK ETA-ansökan minst 3 arbetsdagar före avresan</li>
-            <li>Avgiften är &pound;20 (cirka 250 kr)</li>
+            <li>Avgiften är &pound;20</li>
             <li>Du får vistas i UK upp till 6 månader per inresa</li>
             <li>ETA är giltig i 2 år &mdash; flera inresor</li>
             <li>Du får inte arbeta med en ETA</li>

@@ -38,7 +38,7 @@ export const newsItems: NewsItem[] = [
       "Från och med 8 april 2026 är avgiften för UK ETA £20 i stället för tidigare £16 (en ökning med 25 %). Det är ansökningsdatumet som avgör.",
     body: [
       "Home Office har bekräftat höjningen av avgiften för UK ETA (Electronic Travel Authorisation) från £16 till £20. Den nya taxan gäller från och med 8 april 2026.",
-      "Det är ansökningsdatumet som avgör avgiftens storlek: den som lämnade in sin ansökan före 8 april 2026 betalade £16, medan ansökningar som lämnas in 8 april eller senare kostar £20 (cirka 250 kr).",
+      "Det är ansökningsdatumet som avgör avgiftens storlek: den som lämnade in sin ansökan före 8 april 2026 betalade £16, medan ansökningar som lämnas in 8 april eller senare kostar £20.",
       "Det är ännu en höjning i systemets historia: ETA startade med en avgift på £10, höjdes sedan till £16 och har nu nått £20. Auktorisationen förblir giltig i 2 år och ger rätt till flera inresor (varje vistelse upp till 6 månader).",
       "Höjningen berör medborgare i över 50 länder som behöver UK ETA för att resa in i Storbritannien.",
     ],
