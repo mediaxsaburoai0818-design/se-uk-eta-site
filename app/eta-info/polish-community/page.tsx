@@ -62,7 +62,7 @@ export default function PolishCommunity() {
               { city: "Inget nationellt ID-kort", desc: "Svenskt ID-kort godtas inte sedan oktober 2021" },
               { city: "ETA per person", desc: "Varje resenär, även barn, behöver en egen UK ETA" },
               { city: "Ansök i förväg", desc: "Lämna in ansökan minst 3 arbetsdagar före avresan" },
-              { city: "Avgift £20", desc: "Cirka 250 kr per ansökan" },
+              { city: "Avgift £20", desc: "Per ansökan" },
               { city: "Giltig i 2 år", desc: "Flera inresor under giltighetstiden" },
             ].map((item) => (
               <div key={item.city} className="border border-gray-200 rounded p-3 bg-gray-50">
