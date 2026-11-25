@@ -120,15 +120,14 @@ export default function Fee() {
                 </tr>
                 <tr>
                   <td className="p-3 border-b border-gray-100">Mellanhänders webbplatser</td>
-                  <td className="p-3 border-b border-gray-100 text-red-600">&pound;50 &mdash; &pound;150+</td>
+                  <td className="p-3 border-b border-gray-100 text-red-600">Kan ta ut mer</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <div className="bg-red-50 border-l-4 border-[#8d1812] p-4 rounded-r text-sm mt-4 text-gray-600">
             <strong>Varning:</strong> Många mellanhänder driver webbplatser
-            som ser ut som de officiella UK ETA-sidorna. De tar ut
-            överdrivna avgifter för samma tjänst. Ansök alltid
+            som ser ut som de officiella UK ETA-sidorna. De kan ta ut mer än &pound;20 för samma tjänst. Ansök alltid
             direkt på{" "}
             <a
               href="https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
