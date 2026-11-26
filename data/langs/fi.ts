@@ -72,6 +72,10 @@ const fi: LangContent = {
           "Virallinen osoite on GOV.UK-verkkotunnuksen alla. Ole varovainen sivustojen kanssa, jotka kutsuvat itseään «viralliseksi kumppaniksi» tai «hyväksytyksi edustajaksi»: Britannian viranomaiset eivät valtuuta kolmansia osapuolia jättämään hakemuksia.",
         ] },
       ],
+      sources: [
+        { label: "GOV.UK – Get an electronic travel authorisation (ETA) to visit the UK", url: "https://www.gov.uk/eta" },
+      ],
+      checked: "2026-11-26",
     },
     "status-check": {
       slug: "tilan-tarkistus",
@@ -109,6 +113,10 @@ const fi: LangContent = {
           "Päivämäärä on hyväksyntäviestissä. Jos viestiä ei enää ole, tarkista tila passin tiedoilla.",
         ] },
       ],
+      sources: [
+        { label: "GOV.UK – Get an electronic travel authorisation (ETA) to visit the UK", url: "https://www.gov.uk/eta" },
+      ],
+      checked: "2026-11-26",
     },
     "processing-time": {
       slug: "kasittelyaika",
@@ -163,6 +171,10 @@ const fi: LangContent = {
           `Voit matkustaa useita kertoja luvan ollessa voimassa, mutta yksittäinen oleskelu on rajattu ${F.staySixMonths} kuukauteen, eikä oleskeluja voi ketjuttaa rajattomasti peräkkäin.`,
         ] },
       ],
+      sources: [
+        { label: "GOV.UK – Get an electronic travel authorisation (ETA) to visit the UK", url: "https://www.gov.uk/eta" },
+      ],
+      checked: "2026-11-26",
     },
     faq: {
       slug: "usein-kysytyt-kysymykset",
@@ -177,6 +189,10 @@ const fi: LangContent = {
         { h: "Entä jos hakemus hylätään?", p: ["Valittaa ei voi. Silloin olisi haettava matkan tarkoitukseen sopiva viisumi."] },
         { h: "Tarvitsevatko lapsetkin sen?", p: ["Kyllä. Jokainen, myös vauvat ja lapset, tarvitsee oman lupansa."] },
       ],
+      sources: [
+        { label: "GOV.UK – Get an electronic travel authorisation (ETA) to visit the UK", url: "https://www.gov.uk/eta" },
+      ],
+      checked: "2026-11-26",
     },
     about: {
       slug: "tietoa-oppaasta",

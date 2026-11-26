@@ -11,6 +11,11 @@ export function generateStaticParams() {
 
 const SITE = "https://eta-se.com";
 
+function formatChecked(iso: string, locale: string) {
+  return new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+    .format(new Date(`${iso}T00:00:00Z`));
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; slug: string }> }): Promise<Metadata> {
   const { lang, slug } = await params;
   const ex = findExtra(lang, slug);
@@ -91,6 +96,23 @@ export default async function LangPage({ params }: { params: Promise<{ lang: str
             {page.officialLink?.label ?? c.officialLinkLabel} <span className="arrow" aria-hidden="true">→</span>
           </a>
         </div>
+        {/* 出典と確認日（page.sources / page.checked があるページだけ・extra の LangArticle と同じ形・2026-11-26） */}
+        {c.extraUI && ((page.sources?.length ?? 0) > 0 || page.checked) && <div className="mt-10 border-t border-stone-200 pt-6 text-sm text-stone-500">
+          {(page.sources?.length ?? 0) > 0 && <p className="font-semibold text-stone-700 mb-2">{c.extraUI.sourcesHeading}</p>}
+          <ul className="space-y-1">
+            {(page.sources ?? []).map((s) => (
+              <li key={s.url}>
+                {s.label}:{" "}
+                <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline text-[#022444] break-all">
+                  {s.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
+                </a>
+              </li>
+            ))}
+          </ul>
+          {page.checked && (
+            <p className="mt-3 text-xs">{c.extraUI.checkedLabel} <time dateTime={page.checked}>{formatChecked(page.checked, c.extraUI.dateLocale ?? c.code)}</time></p>
+          )}
+        </div>}
         {/* 同じ言語のほかのページ（各ページが言語TOPからの1本しか張られていなかった・2026-10-14） */}
         <nav className="mt-10 border-t border-stone-200 pt-6">
           <p className="text-sm font-semibold text-stone-900 mb-3">{c.nav.info}</p>

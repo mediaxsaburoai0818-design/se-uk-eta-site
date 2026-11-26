@@ -300,6 +300,7 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
       { label: "GOV.UK – Check if you need a UK visa", url: "https://www.gov.uk/check-uk-visa" },
       { label: "GOV.UK – Standard Visitor visa", url: "https://www.gov.uk/standard-visitor" },
     ],
+    checked: "2026-11-26",
   },
 
   "mobile-app": {

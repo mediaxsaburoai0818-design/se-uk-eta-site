@@ -40,6 +40,10 @@ export type PageContent = {
   lead: string;
   sections: { h: string; p: string[] }[];
   officialLink?: { href: string; label: string }; // 本文下のボタン先を変えるとき（無ければ officialLinkLabel で申請ページへ）
+  // 本文の事実の出典と確認日（2026-11-26 /fi/ から・trust-audit C8）。表示は extraUI の見出し・ラベル（extra と同じ形）。
+  // checked は出典を実際に開いて本文と照合した日（YYYY-MM-DD）。照合していないページには付けない
+  sources?: { label: string; url: string }[];
+  checked?: string;
 };
 
 // ---- 追加トピック（2026-11-15・canada-eta-ro の extra 方式を移植）----------------------------
