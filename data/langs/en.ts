@@ -42,7 +42,7 @@ const en: LangContent = {
     // 2026-10-14 新設。事実は gov.uk/guidance/using-the-uk-eta-app・gov.uk/eta/apply・App Store/Google Play 掲載（同日確認）
     "mobile-app": {
       slug: "uk-eta-app",
-      title: "UK ETA App: Download, Passport Chip Scan & Fixes (2026)",
+      title: "UK ETA App: Apply for £20 on iPhone (iOS 16+) or Android (12+)",
       description: `How to use the official UK ETA app: phone requirements, the ${F.fee} fee, scanning your passport chip, applying for children, and what to do if it fails.`,
       h1: "UK ETA App: How to Apply on Your Phone",
       lead: `The UK ETA app is the official, free app for applying for an Electronic Travel Authorisation. It takes about 10 minutes: you photograph your passport, scan its chip, scan your face and pay the ${F.fee} fee. Last checked against GOV.UK and the app stores on 14 October 2026.`,
