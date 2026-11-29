@@ -64,12 +64,12 @@ const fi: LangContent = {
       sections: [
         { h: "Yksi maksu", p: [
           `Vuosimaksuja tai välissä tehtäviä uusimisia ei ole: maksat hakemuksen yhteydessä ${F.fee} ja lupa on voimassa ${F.validYears} vuotta — tai kunnes passi vanhenee.`,
-          "Summa veloitetaan myös hylkäävässä päätöksessä, koska se kattaa käsittelyn." ] },
+          "GOV.UK:n mukaan maksua ei palauteta hakemuksen jättämisen jälkeen, ei myöskään hylkäävän päätöksen jälkeen." ] },
         { h: "Sivustot, jotka veloittavat enemmän", p: [
-          "On välikäsiä, jotka lisäävät oman palkkionsa virallisen summan päälle. Britannian viranomaiset eivät ole valtuuttaneet niitä, ja ne tekevät juuri sen, minkä voit tehdä itse.",
+          "GOV.UK varoittaa, että muut sivustot voivat veloittaa hakemuksesta enemmän. Toisen sivuston tai sovelluksen kautta haettaessa päätös ei myöskään tule nopeammin.",
           `Jos sivusto pyytää selvästi enemmän kuin ${F.fee}, erotus on niiden palkkio.` ] },
         { h: "Näin tunnistat viralliset sivut", p: [
-          "Virallinen osoite on GOV.UK-verkkotunnuksen alla. Ole varovainen sivustojen kanssa, jotka kutsuvat itseään «viralliseksi kumppaniksi» tai «hyväksytyksi edustajaksi»: Britannian viranomaiset eivät valtuuta kolmansia osapuolia jättämään hakemuksia.",
+          "Virallinen osoite on GOV.UK-verkkotunnuksen alla. Ole varovainen sivustojen kanssa, jotka jäljittelevät valtion palveluja. Hakemuksen voi tehdä myös toisen henkilön puolesta, esimerkiksi perheenjäsenelle, virallisella GOV.UK-sivulla tai UK ETA -sovelluksessa.",
         ] },
       ],
       sources: [
@@ -186,8 +186,8 @@ const fi: LangContent = {
         { h: `Paljonko se maksaa? ${F.fee}`, p: [`Virallinen hinta GOV.UK:ssa on ${F.fee}, kertamaksuna ${F.validYears} vuodeksi.`] },
         { h: `Kuinka kauan voimassa? ${F.validYears} vuotta`, p: ["Tai kunnes passi vanhenee, jos se tapahtuu aiemmin. Kattaa useita matkoja."] },
         { h: "Kauanko kestää? Yleensä vuorokauden", p: [`Varaudu enintään ${F.decisionDays} arkipäivään äläkä jätä viime tinkaan.`] },
-        { h: "Entä jos hakemus hylätään?", p: ["Valittaa ei voi. Silloin olisi haettava matkan tarkoitukseen sopiva viisumi."] },
-        { h: "Tarvitsevatko lapsetkin sen?", p: ["Kyllä. Jokainen, myös vauvat ja lapset, tarvitsee oman lupansa."] },
+        { h: "Entä jos hakemus hylätään?", p: ["Päätöksestä ei voi valittaa. Voit hakea ETA:a uudelleen tai hakea matkan tarkoitukseen sopivaa viisumia, esimerkiksi Standard Visitor -viisumia. Hakemusmaksua ei palauteta."] },
+        { h: "Tarvitsevatko lapsetkin sen?", p: ["Kyllä. Jokainen, myös vauvat ja lapset, tarvitsee oman lupansa. Voit hakea luvan myös muiden puolesta, esimerkiksi lapsillesi."] },
       ],
       sources: [
         { label: "GOV.UK – Get an electronic travel authorisation (ETA) to visit the UK", url: "https://www.gov.uk/eta" },

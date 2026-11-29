@@ -107,3 +107,52 @@
 @media (max-width:900px){.xskin:not(:has(.xsub)) .xgrid h2{font-size:24px !important}}
 /* 見出しの上に間を取る（space-y の余白を h2 の margin:0 が消していた） */
 .xskin:not(:has(.xsub)) .xgrid section * + h2{margin-top:34px !important}
+
+/* ── 2026-11-29 okina：下層のキービジュアルを「画像が先」に（全サイト・全言語の下層） ──
+   画像を画面幅いっぱい（角丸・影なし）にし、見出しは画像の中、下端は白い背景になじませる。説明文は画像の下の「要点」枠。
+   写真の無いページは --xhero-fallback の写真を使う。上の「PC＝左右に並べる」規則をここで上書きする（中身の文章は触らない）。 */
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type{
+  display:grid !important;grid-column:1/-1;order:-1;
+  width:100vw;margin:0 calc(50% - 50vw) 34px !important;padding:0 !important;
+  grid-template-columns:minmax(var(--container-pad,24px),1fr) minmax(0,calc(var(--container-max,1200px) - 2*var(--container-pad,24px))) minmax(var(--container-pad,24px),1fr) !important;
+  grid-template-rows:minmax(200px,1fr) auto auto 64px !important;grid-auto-rows:auto;
+  column-gap:0 !important;align-items:end !important;min-height:0;overflow:hidden !important}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type > img,
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type:not(:has(> img))::before{
+  position:relative !important;inset:auto !important;grid-column:1/-1 !important;grid-row:1/5 !important;align-self:stretch !important;
+  width:100% !important;height:100% !important;min-height:440px;aspect-ratio:auto !important;object-fit:cover;object-position:center;
+  border-radius:0 !important;box-shadow:none !important;margin:0 !important;z-index:0;contain:size}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type:not(:has(> img))::before{content:"";background:var(--xhero-fallback) center/cover no-repeat}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type::after{
+  content:"";grid-column:1/-1;grid-row:1/5;align-self:stretch;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(4,18,32,.06) 0%,rgba(4,18,32,.30) 42%,rgba(4,18,32,.62) 74%,rgba(4,18,32,.40) 88%,#fff 100%)}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type .sub-hero-scrim{display:none !important}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type .kicker{grid-column:2 !important;grid-row:2 !important;align-self:end;z-index:2;color:#fff !important;opacity:.92;margin:0 0 10px !important}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type h1{grid-column:2 !important;grid-row:3 !important;z-index:2;color:#fff !important;font-size:46px !important;max-width:860px;margin:0 !important;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type h1 ~ p,
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type h1 ~ div,
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type nav{grid-column:2 !important;grid-row:auto !important;z-index:2;max-width:860px !important}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type h1 ~ p,
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type h1 ~ div{
+  margin:0 !important;padding:14px 24px !important;background:var(--color-bg-lighter,#F4F7FA);border-left:4px solid var(--color-cta);color:var(--color-text) !important;text-shadow:none !important}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type h1 + p,
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type h1 + div{padding-top:20px !important}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type > div > :last-child:not(h1):not(.kicker){padding-bottom:20px !important}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type nav{margin:0 0 14px !important;color:var(--color-muted) !important}
+@media (max-width:900px){
+  .xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type{grid-template-columns:16px minmax(0,1fr) 16px !important;grid-template-rows:minmax(130px,1fr) auto auto 48px !important;margin-bottom:26px !important}
+  .xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type > img,
+  .xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type:not(:has(> img))::before{min-height:300px}
+  .xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type h1{font-size:29px !important}
+  .xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type h1 ~ p,
+  .xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type h1 ~ div{padding:12px 16px !important;font-size:16px !important}
+}
+
+/* パンくずは画像の下へ（画像を先に見せる） */
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:has(> div > nav[aria-label="Breadcrumb"]:only-child),
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:has(> div > nav.text-gray-500.mb-8:only-child){order:0 !important;padding-top:0 !important;margin-bottom:18px !important}
+.xskin.xskin.xskin:not(:has(.xsub)) .xgrid > div > section:first-of-type .kicker a{color:#fff !important}
+.xskin{--xhero-fallback:url(/sub-hero/transit.jpg)}
+/* 長いURL・ボタンでスマホが横にはみ出さないように（2026-11-29） */
+.xskin .xgrid section a{overflow-wrap:anywhere}
+.xskin .xgrid section .btn{max-width:100%;white-space:normal}
