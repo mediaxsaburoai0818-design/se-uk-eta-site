@@ -272,20 +272,18 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
       { h: "Miten tunnistat virallisen sivun?", blocks: [
         { ul: [
           "Verkko-osoitteessa on gov.uk (Britannian hallituksen verkkotunnus)",
-          "Sivustoa ylläpitää Home Office",
           `Maksu on täsmälleen ${F.fee}`,
-          "Sivustolla on GOV.UK:n tunnusomainen musta-valkoinen ulkoasu",
           "Se ei peri maksua ”nopeammasta” käsittelystä",
         ] },
       ] },
       { h: "Miten tunnistat väärennetyn sivun?", blocks: [
-        { note: "Varoitusmerkit: verkko-osoitteessa ei ole gov.uk · maksu selvästi yli " + F.fee + " · lupaus ”taatusta hyväksynnästä” · tarjous ”nopeammasta käsittelystä” · aggressiivinen mainonta tai tunkeilevat ponnahdusikkunat · GOV.UK-logo puuttuu." },
+        { note: "Varoitusmerkit: verkko-osoitteessa ei ole gov.uk · maksu selvästi yli " + F.fee + " · lupaus ”taatusta hyväksynnästä” · tarjous ”nopeammasta käsittelystä” · aggressiivinen mainonta tai tunkeilevat ponnahdusikkunat." },
       ] },
       { h: "Virallinen mobiilisovellus", blocks: [
         "UK ETA -hakemuksen voi jättää myös virallisessa ”UK ETA” -mobiilisovelluksessa:",
         { ul: [
-          "iOS: hae ”UK ETA” App Storesta (julkaisija: Home Office)",
-          "Android: hae ”UK ETA” Google Playsta (julkaisija: Home Office)",
+          "iOS: hae ”UK ETA” App Storesta",
+          "Android: hae ”UK ETA” Google Playsta",
         ] },
       ] },
       { h: "Muita hyödyllisiä viranomaissivuja", blocks: [
@@ -300,7 +298,7 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
       { label: "GOV.UK – Check if you need a UK visa", url: "https://www.gov.uk/check-uk-visa" },
       { label: "GOV.UK – Standard Visitor visa", url: "https://www.gov.uk/standard-visitor" },
     ],
-    checked: "2026-11-26",
+    checked: "2026-11-30",
   },
 
   "mobile-app": {

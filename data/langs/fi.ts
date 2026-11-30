@@ -110,13 +110,13 @@ const fi: LangContent = {
           "Lupa kuuluu siihen passiin, jolla se haettiin. Jos uusit passin, sinun on haettava uusi ETA, vaikka voimassaoloa olisi jäljellä.",
         ] },
         { h: "Näin löydät päivämäärän", p: [
-          "Päivämäärä on hyväksyntäviestissä. Jos viestiä ei enää ole, tarkista tila passin tiedoilla.",
+          "Tarkista päättymispäivä GOV.UK:n palvelussa gov.uk/check-eta sillä passilla, jolla haun teit.",
         ] },
       ],
       sources: [
         { label: "GOV.UK – Get an electronic travel authorisation (ETA) to visit the UK", url: "https://www.gov.uk/eta" },
       ],
-      checked: "2026-11-26",
+      checked: "2026-11-30",
     },
     "processing-time": {
       slug: "kasittelyaika",
