@@ -6,7 +6,7 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
   "who-needs-eta": {
     slug: "kuka-tarvitsee-eta",
     group: "eta",
-    title: "Kuka tarvitsee UK ETA:n? Kansalaisuudet ja poikkeukset 2026",
+    title: "ETA vai viisumi Englantiin? Suomalaiset tarvitsevat ETA:n (£20) alle 6 kk matkoille",
     description: "Kuka tarvitsee UK ETA:n ja kuka on vapautettu: Britannian ja Irlannin kansalaiset, oleskeluluvan haltijat ja airside-kauttakulku. Opas kansalaisuuden mukaan.",
     h1: "Kuka tarvitsee UK ETA:n?",
     lead: "UK ETA vaaditaan viisumivapaiden maiden kansalaisilta lyhyillä oleskeluilla (matkailu, liikematkat, lyhyt opiskelu). Jokainen matkustaja, myös vauvat ja lapset, tarvitsee oman ETA:n.",
