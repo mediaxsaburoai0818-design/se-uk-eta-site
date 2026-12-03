@@ -23,7 +23,7 @@ const features = [
     icon: "coin",
     tone: "icon-red",
     title: "Avgift endast £20",
-    desc: "En engångsavgift på £20 (cirka 250 kr) för en auktorisation som gäller i 2 år, med flera inresor till Storbritannien.",
+    desc: "En engångsavgift på £20 för en auktorisation som gäller i 2 år, med flera inresor till Storbritannien.",
   },
   {
     icon: "shield",
