@@ -65,10 +65,7 @@ export default function Expiration() {
         <div className="max-w-4xl mx-auto px-6 py-10">
           <h2 className="heading-band mb-6">Kan jag resa med en ETA som snart löper ut?</h2>
           <p className="text-gray-600 leading-relaxed">
-            UK ETA måste vara giltig vid inresan i Storbritannien. Den behöver
-            inte vara giltig under hela vistelsen &mdash; det viktiga är att den
-            är giltig på ankomstdagen. Det rekommenderas dock att lämna in en
-            ny ansökan i god tid.
+            Enligt GOV.UK gäller en ETA i 2 år eller tills passet löper ut, beroende på vilket som inträffar först. GOV.UK anger inga regler för en ETA som löper ut under vistelsen, så kontrollera utgångsdatumet i förväg (gov.uk/check-eta) och ansök vid behov om en ny ETA i god tid.
           </p>
         </div>
       </section>
