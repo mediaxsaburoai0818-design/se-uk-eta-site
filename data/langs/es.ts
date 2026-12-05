@@ -22,7 +22,7 @@ const es: LangContent = {
   pages: {
     "what-is-eta": {
       slug: "que-es-la-eta",
-      title: "ETA Reino Unido (United Kingdom): qué es, £20 y cómo solicitarla | 2026",
+      title: "Qué es la UK ETA: autorización previa obligatoria, no un visado | 2026",
       description:
         "La ETA del Reino Unido (UK ETA) es una autorización electrónica previa al viaje. No es un visado: se pide online, cuesta " + F.fee + ", ligada al pasaporte.",
       h1: "Qué es la UK ETA",
