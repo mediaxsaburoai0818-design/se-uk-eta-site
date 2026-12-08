@@ -69,6 +69,8 @@ export default function Application() {
         <p>
           Appen ber dig ta ett ansiktsfoto för att verifiera din identitet. Fotot bör tas i god belysning, mot en
           neutral bakgrund, utan glasögon och huvudbonad.
+          {" "}GOV.UK:s exakta krav på fotot (storlek, bakgrund, glasögon och barn) finns under{" "}
+          <Link href="/eta-info/photo-requirements/">Foto till UK ETA</Link>.
         </p>
       ),
     },

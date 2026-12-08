@@ -76,9 +76,9 @@ const en: LangContent = {
     // 2026-10-15 強化（「apply for uk eta」「uk eta application online」11〜12位）。事実は gov.uk/eta/apply・gov.uk/eta（同日確認）
     application: {
       slug: "how-to-apply",
-      title: `Apply for a UK ETA Online: Official GOV.UK Form or App (${F.fee}, 2026)`,
+      title: `UK ETA Application Form: How to Apply Online or in the App (${F.fee}, 2026)`,
       description: `Apply for a UK ETA at gov.uk/eta/apply or in the official UK ETA app: ${F.fee}, your passport, an email, a card and a face photo. Decision usually within a day.`,
-      h1: "How to apply for a UK ETA online",
+      h1: "How to apply for a UK ETA: the application form step by step",
       lead: `Apply for a UK ETA online at gov.uk/eta/apply or in the official UK ETA app — there is no appointment and nothing to post. It costs ${F.fee}, and most decisions arrive by email within a day. Last checked against GOV.UK on 15 October 2026.`,
       sections: [
         { h: "What to have ready", p: [

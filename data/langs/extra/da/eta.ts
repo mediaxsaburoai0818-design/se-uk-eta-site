@@ -365,6 +365,144 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
     ],
   },
 
+  "photo-requirements": {
+    slug: "eta-foto-krav",
+    group: "eta",
+    title: "ETA-foto til UK: de officielle krav fra GOV.UK (2026)",
+    description: "Krav til UK ETA-foto ifølge GOV.UK: i farver, JPG, mindst 600×750 px, 50 KB til 6 MB, ensfarvet lys baggrund og ingen filtre. Ellers kan ETA blive forsinket.",
+    h1: "Krav til fotoet i UK ETA",
+    lead: "Alle ansøgninger om UK ETA skal have et digitalt foto af ansøgerens ansigt. GOV.UK kræver, at det følger reglerne for digitale ansigtsfotos: i farver, skarpt, mindst 600 × 750 pixels, mellem 50 KB og 6 MB, en JPG-fil og en ensfarvet, lys baggrund. Lever fotoet ikke op til reglerne, kan ansøgningen blive forsinket eller afvist.",
+    card: "Størrelse, filformat, baggrund, briller og børn: de officielle fotoregler",
+    sections: [
+      { h: "Hvilke fotos ansøgningen kræver", blocks: [
+        "GOV.UK nævner to fotos: et foto af det pas, du rejser med, og et foto af ansøgerens ansigt. Denne side handler om ansigtsfotoet.",
+        { ul: [
+          "I [UK ETA-appen](/da/eta-app/) bruger du telefonens kamera til at scanne dit pas og tage fotoet af dit ansigt.",
+          "Søger du online, uploader du et foto af dit ansigt. Det skal følge GOV.UK's regler for digitale ansigtsfotos.",
+          "Søger du for en person, der ikke er sammen med dig, skal det ske online med et foto af personens pas og et foto af personens ansigt.",
+        ] },
+        { note: "Ifølge GOV.UK kan ansøgningen blive forsinket eller afvist, hvis ansigtsfotoet ikke lever op til reglerne. Får du afslag, skal du søge igen og betale igen: gebyret refunderes ikke." },
+      ] },
+      { h: "Filformat og størrelse", blocks: [
+        { table: { head: ["Krav", "GOV.UK's regel"], rows: [
+          ["Størrelse", "Mindst 600 pixels bred og 750 pixels høj"],
+          ["Filstørrelse", "Mindst 50 KB og højst 6 MB"],
+          ["Filtype", "JPG eller JPEG"],
+          ["Retning", "Lodret (portræt); ikke spejlvendt eller vendt"],
+          ["Farver og kvalitet", "I farver, klart og skarpt, taget i et godt oplyst rum"],
+          ["Redigering", "Ikke ændret med software eller på anden måde (fx ingen filtre)"],
+        ] } },
+        "Ifølge GOV.UK må fotoet tages med en telefon eller tablet. Der er ikke angivet mål i millimeter, fordi det er et digitalt foto og ikke et udskrevet pasfoto.",
+      ] },
+      { h: "Det skal fotoet vise", blocks: [
+        { ul: [
+          "Dit hoved, dine skuldre og din overkrop",
+          "En ensfarvet, lys baggrund i tydelig kontrast til dig",
+          "Ingen andre personer eller genstande",
+          "Dit ansigt tydeligt synligt, mens du ser lige ind i kameraet",
+          "Et neutralt ansigtsudtryk med lukket mund og øjnene åbne og synlige",
+          "Intet hår foran øjnene, ingen skygger i ansigtet eller bag dig og ingen røde øjne",
+          "Ingen hovedbeklædning, medmindre det er af religiøse eller medicinske grunde",
+          "Skuldre og overkrop påklædt",
+        ] },
+        "Fotoet skal være af dig, ikke af et dokument: det må ikke være en scanning eller et foto af et andet foto, og det må ikke være det samme foto som i dit pas eller id-kort.",
+        "GOV.UK anbefaler, at en anden person tager fotoet, fordi det mindsker risikoen for, at det bliver afvist.",
+      ] },
+      { h: "Briller", blocks: [
+        "Brug ikke briller, medmindre du er nødt til det. Er du nødt til det, må det ikke være solbriller eller farvede briller, og øjnene må ikke være dækket af stellet eller af genskin, refleksioner eller skygger.",
+      ] },
+      { h: "Fotos af spædbørn og børn", blocks: [
+        "Alle børn, også spædbørn, skal have deres egen ETA og dermed også deres eget ansigtsfoto. Se også [UK ETA til børn og familier](/da/eta-til-born-og-familie/).",
+        { ul: [
+          "Barnet skal være alene på billedet. Spædbørn må ikke holde legetøj eller have sut.",
+          "Børn under 6 år behøver ikke at se direkte ind i kameraet eller have et neutralt udtryk.",
+          "Børn under ét år behøver ikke at have øjnene åbne. Du må støtte hovedet med hånden, men hånden må ikke være synlig.",
+          "Læg et barn under ét år på et ensfarvet, lyst lagen, og tag fotoet oppefra.",
+        ] },
+      ] },
+    ],
+    faq: [
+      { q: "Kan jeg bruge mit pasfoto til UK ETA?", a: "Nej. Ifølge GOV.UK må ansigtsfotoet ikke være det samme foto som i dit pas eller id-kort, og det må ikke være en scanning eller et foto af et andet foto. Tag et nyt foto." },
+      { q: "Kan jeg tage ETA-fotoet med min telefon?", a: "Ja. Ifølge GOV.UK må fotoet tages med en telefon eller tablet. I UK ETA-appen tager du det med telefonens kamera under ansøgningen." },
+      { q: "Skal baggrunden være hvid?", a: "GOV.UK kræver en ensfarvet, lys baggrund i tydelig kontrast til dig. Den behøver ikke at være helt hvid." },
+      { q: "Hvad sker der, hvis mit foto ikke bliver godkendt?", a: "Ifølge GOV.UK kan ansøgningen blive forsinket eller afvist. Får du afslag, skal du søge igen, og gebyret refunderes ikke." },
+    ],
+    sources: [
+      { label: "GOV.UK – Apply for an ETA", url: "https://www.gov.uk/eta/apply" },
+      { label: "GOV.UK – Take a photo of your face for a visa application or permission (fotoregler)", url: "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission" },
+    ],
+    checked: "2026-12-08",
+  },
+
+  "northern-ireland-ireland": {
+    slug: "nordirland-og-irland-eta",
+    group: "eta",
+    title: "UK ETA til Nordirland og rejser fra Irland: hvem skal have en? (2026)",
+    description: "Nordirland er en del af UK, så reglerne for UK ETA gælder dér, men ikke i Republikken Irland. Hvem skal have ETA ved rejser fra Irland, og hvem er undtaget.",
+    h1: "Nordirland, Irland og UK ETA",
+    lead: "UK ETA er en rejsetilladelse til Storbritannien (inklusive Nordirland), Jersey, Guernsey og Isle of Man. Den gælder ikke for Republikken Irland, som er et andet land, medlem af EU, med sine egne indrejseregler. Nordirland er derimod en del af Storbritannien: Der er ingen immigrationskontrol ved landegrænsen til Irland, men ifølge Home Office skal alle, der rejser ind i Nordirland, have en ETA, hvis deres nationalitet kræver det.",
+    card: "Fra Dublin til Belfast, bopæl i Irland og Common Travel Area",
+    sections: [
+      { h: "Skal jeg have UK ETA til Irland?", blocks: [
+        "Ikke på grund af UK ETA. Ingen officiel kilde siger, at UK ETA er nødvendig eller gyldig til indrejse i Republikken Irland. Indrejse i Irland følger de irske regler: Tjek [Irish Immigration Service](https://www.irishimmigration.ie/) (den irske udlændingemyndighed).",
+        "Nordirland (fx Belfast) er noget andet: Det er en del af Storbritannien, så her gælder reglerne for UK ETA. Som dansk statsborger, og dermed EU-borger, skal du have en ETA til Nordirland, medmindre en af undtagelserne på denne side gælder for dig.",
+      ] },
+      { h: "Det korte svar", blocks: [
+        { table: { head: ["Din situation", "UK ETA?"], rows: [
+          ["Irsk eller britisk statsborger (også med dobbelt statsborgerskab)", "Ingen ETA; med dobbelt statsborgerskab kan du ikke få en"],
+          ["Lovligt bosat i Irland, med en nationalitet der skal have ETA, på rejse til Storbritannien fra Irland, Jersey, Guernsey eller Isle of Man", "Ingen ETA, men medbring et irsk dokument, der viser, at du bor i Irland (fra 16 år)"],
+          ["På ferie i Irland og derefter videre til Nordirland eller Great Britain (England, Skotland og Wales)", "ETA kræves, hvis din nationalitet skal have en"],
+          ["Bosat i Irland og flyver til Storbritannien fra et sted uden for Common Travel Area", "ETA kræves, hvis din nationalitet skal have en"],
+          ["Nationalitet der skal have visum til Storbritannien", "Et britisk visum (eller et visum under British-Irish Visa Scheme), ikke en ETA"],
+        ] } },
+      ] },
+      { h: "Ingen grænsekontrol betyder ikke ingen ETA", blocks: [
+        "Storbritannien, Irland, Jersey, Guernsey og Isle of Man udgør Common Travel Area (CTA, et fælles rejseområde). Ifølge GOV.UK skal du aldrig igennem immigrationskontrol ved landegrænsen mellem Irland og Nordirland.",
+        "Det handler om kontrol, ikke om tilladelse. I sit ETA-faktaark (april 2026) skriver Home Office, at alle, der ankommer til Storbritannien, også dem, der rejser ind i Nordirland, fortsat skal rejse ind i overensstemmelse med de britiske immigrationsregler, herunder have en ETA, hvis de skal have en.",
+        "GOV.UK's sider om ETA nævner ikke Nordirland særskilt. De beskriver ETA som tilladelse til at rejse til Storbritannien, Jersey, Guernsey eller Isle of Man, og Nordirland er en del af Storbritannien.",
+      ] },
+      { h: "Hvis du bor i Irland", blocks: [
+        "Ifølge GOV.UK skal du ikke have en ETA, hvis du kommer fra et land, der normalt skal have en, og du rejser ind i Storbritannien fra Irland, Guernsey, Jersey eller Isle of Man. Er du 16 år eller ældre, skal du medbringe et af disse dokumenter:",
+        { ul: [
+          "Irsk kørekort eller irsk øvelseskørekort (Irish learner permit)",
+          "Medical card eller GP visit card",
+          "Det europæiske sygesikringskort (EHIC)",
+          "Irish Residence Permit (irsk opholdstilladelse) eller Permanent Residence Certificate",
+          "National Age Card eller diplomatisk identitetskort",
+        ] },
+        "Dokumentet skal være en original udstedt af den irske regering og være gyldigt, når du rejser. Børn under 16 år skal ikke dokumentere, at de bor i Irland.",
+        "Undtagelsen gælder kun rejser inden for CTA. Ifølge vejledning fra Home Office skal personer fra visumfrie lande, der bor i Irland, have en ETA for at rejse til Storbritannien fra et sted uden for CTA, fx på et fly fra København til London.",
+        "Skal du med din nationalitet have visum til Storbritannien, ændrer det ikke noget, at du bor i Irland: Du skal have et visum, før du rejser til Storbritannien. Visa udstedt af Irland gælder ikke i Storbritannien, bortset fra visa under British-Irish Visa Scheme (BIVS).",
+      ] },
+      { h: "Irske statsborgere", blocks: [
+        "Irske statsborgere skal ikke have en ETA. GOV.UK tilføjer, at personer med dobbelt statsborgerskab, hvor det ene er irsk (eller britisk), ikke kan få en ETA og rejser på det irske eller britiske pas. Under CTA kan irske statsborgere bo, arbejde og studere i Storbritannien, og britiske statsborgere i Irland.",
+        "Den irske regering (Department of Foreign Affairs) oplyser, at irske og britiske statsborgere ikke skal have pas med på rejser inden for CTA, men at flyselskaber ofte kræver det ved boarding.",
+      ] },
+      { h: "Videre fra Storbritannien til Irland", blocks: [
+        "UK ETA er tilladelse til at rejse til Storbritannien og Crown Dependencies (de britiske kronbesiddelser). Irland har sine egne immigrationsregler. Det irske Department of Foreign Affairs oplyser, at statsborgere uden for EØS skal have et gyldigt rejsedokument og, hvis det kræves, et irsk indrejse- eller transitvisum. Tjek Irish Immigration Service, før du rejser.",
+      ] },
+      { h: "Hvor de officielle kilder ikke er tydelige", blocks: [
+        { note: "GOV.UK beskriver ikke, hvilken kontrol der eventuelt foretages af besøgende, der kører fra Irland til Nordirland ad landevejen. Det, der står fast, er, at kravet om ETA stadig gælder. Er din situation ikke beskrevet her, så brug GOV.UK's webchat om ETA eller værktøjet [Check if you need a UK visa](https://www.gov.uk/check-uk-visa)." },
+      ] },
+    ],
+    faq: [
+      { q: "Skal jeg have ETA for at køre fra Dublin til Belfast?", a: "Ja, hvis din nationalitet kræver ETA, og du ikke bor i Irland; det gælder danske statsborgere. Der er ingen immigrationskontrol ved landegrænsen, men ifølge Home Office skal alle, der rejser ind i Nordirland, følge de britiske immigrationsregler, herunder have en ETA, hvis de skal have en." },
+      { q: "Jeg bor i Irland. Skal jeg have UK ETA?", a: "Ikke når du rejser til Storbritannien fra Irland, Jersey, Guernsey eller Isle of Man, hvis du er lovligt bosat i Irland og har et originalt irsk dokument med, fx Irish Residence Permit eller irsk kørekort (fra 16 år). Du skal have en ETA, når du rejser til Storbritannien fra et sted uden for Common Travel Area." },
+      { q: "Skal irske statsborgere have UK ETA?", a: "Nej. Irske statsborgere skal ikke have en ETA. Har du både irsk og et andet statsborgerskab, kan du ifølge GOV.UK ikke få en ETA: Rejs på dit gyldige irske pas." },
+      { q: "Kan jeg rejse ind i Irland med UK ETA?", a: "Ingen officiel kilde siger det. ETA dækker Storbritannien, Jersey, Guernsey og Isle of Man; indrejse i Irland følger de irske regler. Tjek Irish Immigration Service." },
+    ],
+    sources: [
+      { label: "GOV.UK – When you do not need an ETA (inkl. bosat i Irland)", url: "https://www.gov.uk/eta/when-not-need-eta" },
+      { label: "Home Office – ETA factsheet, april 2026 (Nordirland)", url: "https://homeofficemedia.blog.gov.uk/electronic-travel-authorisation-eta-factsheet-april-2026/" },
+      { label: "GOV.UK – Travelling to the UK from Ireland, Isle of Man, Guernsey or Jersey", url: "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey" },
+      { label: "GOV.UK – ETA: Irish resident exemption (vejledning til sagsbehandlere)", url: "https://www.gov.uk/government/publications/electronic-travel-authorisation-irish-resident-exemption-caseworker-guidance" },
+      { label: "Den irske regering (DFA) – Brexit and You: Northern Ireland", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-and-you-northern-ireland/" },
+      { label: "Den irske regering (DFA) – Brexit: Frequently Raised Topics", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-frequently-raised-topics/" },
+      { label: "Irish Immigration Service", url: "https://www.irishimmigration.ie/" },
+    ],
+    checked: "2026-12-08",
+  },
+
   "transit": {
     slug: "transit-gennem-storbritannien",
     group: "eta",

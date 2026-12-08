@@ -366,6 +366,142 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
     ],
   },
 
+  "photo-requirements": {
+    slug: "foto-pro-eta",
+    group: "eta",
+    title: "Foto pro UK ETA 2026: velikost, pozadí a pravidla GOV.UK",
+    description: "Foto pro UK ETA podle GOV.UK: barevný snímek JPG, nejméně 600×750 pixelů, 50 kB–6 MB, jednobarevné světlé pozadí, bez filtrů. Špatné foto může ETA zdržet.",
+    h1: "Foto pro UK ETA: požadavky",
+    lead: "Ke každé žádosti o UK ETA je potřeba digitální fotografie obličeje žadatele. Podle GOV.UK musí odpovídat pravidlům pro digitální fotografie obličeje: barevná, ostrá, nejméně 600 × 750 pixelů, 50 kB až 6 MB, ve formátu JPG a na jednobarevném světlém pozadí. Pokud fotografie pravidla nesplňuje, může se vyřízení žádosti zdržet nebo může být žádost zamítnuta.",
+    card: "Velikost, formát souboru, pozadí, brýle a děti: oficiální pravidla pro fotografii",
+    sections: [
+      { h: "Jaké fotografie žádost vyžaduje", blocks: [
+        "GOV.UK uvádí dvě fotografie: snímek pasu, se kterým budete cestovat, a fotografii obličeje žadatele. Tato stránka se týká fotografie obličeje.",
+        { ul: [
+          "V [aplikaci UK ETA](/cs/aplikace-uk-eta/) naskenujete pas a vyfotíte obličej fotoaparátem telefonu.",
+          "Při žádosti online nahrajete fotografii svého obličeje. Musí odpovídat pravidlům GOV.UK pro digitální fotografie obličeje.",
+          "Pokud žádáte za jinou osobu, která s vámi není, musíte žádat online a potřebujete snímek jejího pasu a fotografii jejího obličeje.",
+        ] },
+        { note: "GOV.UK: pokud fotografie obličeje žadatele nesplňuje pravidla, může se vyřízení žádosti zdržet nebo může být žádost zamítnuta. Po zamítnutí je nutné požádat znovu a znovu zaplatit poplatek – poplatek se nevrací." },
+      ] },
+      { h: "Formát a velikost souboru", blocks: [
+        { table: { head: ["Požadavek", "Pravidlo GOV.UK"], rows: [
+          ["Rozměry", "Nejméně 600 pixelů na šířku a 750 pixelů na výšku"],
+          ["Velikost souboru", "Nejméně 50 kB a nejvýše 6 MB"],
+          ["Typ souboru", "JPG nebo JPEG"],
+          ["Orientace", "Na výšku; nesmí být zrcadlově převrácená ani otočená"],
+          ["Barva a kvalita", "Barevná, zřetelná a ostrá, pořízená v dobře osvětlené místnosti"],
+          ["Úpravy", "Bez úprav softwarem nebo jiným způsobem, například bez filtru"],
+        ] } },
+        "Podle GOV.UK lze fotografii pořídit telefonem nebo tabletem. Rozměr v milimetrech se neuvádí, protože jde o digitální fotografii, nikoli o tištěnou.",
+      ] },
+      { h: "Co musí fotografie zachycovat", blocks: [
+        { ul: [
+          "Hlavu, ramena a horní část těla",
+          "Jednobarevné světlé pozadí, od kterého se zřetelně odlišujete",
+          "Žádné další osoby ani předměty",
+          "Zřetelně viditelný obličej a pohled přímo do objektivu",
+          "Neutrální výraz se zavřenými ústy, otevřené a viditelné oči",
+          "Žádné vlasy přes oči, žádné stíny na obličeji ani za vámi a žádné červené oči",
+          "Bez pokrývky hlavy, pokud ji nenosíte z náboženských nebo zdravotních důvodů",
+          "Zakrytá ramena a horní část těla",
+        ] },
+        "Fotografie musí zachycovat vás, nikoli doklad: nesmí jít o sken nebo fotografii jiné fotografie a nesmí to být stejná fotografie jako ve vašem pasu nebo občanském průkazu.",
+        "GOV.UK doporučuje, aby vás vyfotila jiná osoba – snižuje se tím riziko, že fotografie bude odmítnuta.",
+      ] },
+      { h: "Brýle", blocks: [
+        "Brýle nenoste, pokud to není nutné. Pokud je nosit musíte, nesmí jít o sluneční ani tónované brýle a oči nesmí zakrývat obroučky, odlesky, odrazy ani stíny.",
+      ] },
+      { h: "Fotografie kojenců a dětí", blocks: [
+        "Každé dítě, včetně kojenců, potřebuje vlastní ETA, a tedy i vlastní fotografii obličeje. Viz také [děti a rodina](/cs/deti-a-rodina/).",
+        { ul: [
+          "Dítě musí být na fotografii samo. Kojenci nesmí držet hračky ani mít dudlík.",
+          "Děti mladší 6 let se nemusí dívat přímo do objektivu ani mít neutrální výraz.",
+          "Děti mladší 1 roku nemusí mít otevřené oči. Hlavu můžete podepřít rukou, ruka ale nesmí být vidět.",
+          "Dítě mladší 1 roku položte na jednobarevné světlé prostěradlo a vyfoťte je shora.",
+        ] },
+      ] },
+    ],
+    faq: [
+      { q: "Mohu pro UK ETA použít fotografii z pasu?", a: "Ne. Podle GOV.UK nesmí být fotografie obličeje stejná jako fotografie ve vašem pasu nebo občanském průkazu a nesmí jít o sken nebo fotografii jiné fotografie. Pořiďte novou fotografii." },
+      { q: "Mohu foto pro ETA pořídit telefonem?", a: "Ano. Podle GOV.UK lze fotografii pořídit telefonem nebo tabletem. V aplikaci UK ETA ji pořídíte fotoaparátem telefonu přímo během vyplňování žádosti." },
+      { q: "Musí být pozadí bílé?", a: "GOV.UK požaduje jednobarevné světlé pozadí, od kterého se zřetelně odlišujete. Čistě bílé pozadí nevyžaduje." },
+      { q: "Co se stane, když fotografie nebude přijata?", a: "Podle GOV.UK se vyřízení žádosti může zdržet nebo může být žádost zamítnuta. Při zamítnutí musíte požádat znovu a poplatek se nevrací." },
+    ],
+    sources: [
+      { label: "GOV.UK – Apply for an ETA", url: "https://www.gov.uk/eta/apply" },
+      { label: "GOV.UK – Take a photo of your face for a visa application or permission (pravidla pro fotografii obličeje)", url: "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission" },
+    ],
+    checked: "2026-12-08",
+  },
+
+  "northern-ireland-ireland": {
+    slug: "severni-irsko-a-irsko",
+    group: "eta",
+    title: "Potřebujete ETA do Irska? UK ETA platí pro Severní Irsko – Irsko má vlastní pravidla (2026)",
+    description: "UK ETA je povolení pro Spojené království včetně Severního Irska, ne pro Irsko, které má vlastní pravidla. Irští občané a obyvatelé Irska mohou být osvobozeni.",
+    h1: "Severní Irsko, Irsko a UK ETA",
+    lead: "UK ETA je cestovní povolení pro Spojené království (jehož součástí je Severní Irsko), Jersey, Guernsey a ostrov Man. Irská republika je samostatný stát a člen EU s vlastními pravidly vstupu a žádný oficiální zdroj neuvádí, že by UK ETA byla pro Irsko potřeba nebo že by tam platila. Pro Severní Irsko naopak pravidla ETA platí, přestože na pozemní hranici mezi Irskem a Severním Irskem neprobíhá imigrační kontrola.",
+    card: "Z Dublinu do Belfastu, bydliště v Irsku a Common Travel Area",
+    sections: [
+      { h: "Stručná odpověď", blocks: [
+        { table: { head: ["Vaše situace", "Potřebujete UK ETA?"], rows: [
+          ["Cestujete pouze do Irské republiky", "UK ETA se na Irsko nevztahuje – ověřte si irská pravidla vstupu"],
+          ["Občan Irska nebo Spojeného království (včetně dvojího občanství)", "Ne – osoby s dvojím občanstvím ETA získat nemohou"],
+          ["Legálně žijete v Irsku, vaše státní příslušnost vyžaduje ETA a cestujete do Spojeného království z Irska, Jersey, Guernsey nebo ostrova Man", "Ne, ale mějte u sebe irský doklad prokazující, že žijete v Irsku (od 16 let)"],
+          ["Dovolená v Irsku a pak cesta do Severního Irska nebo jinam do Spojeného království", "Ano, pokud ji vyžaduje vaše státní příslušnost – to platí i pro občany Česka"],
+          ["Žijete v Irsku a letíte do Spojeného království z místa mimo Common Travel Area", "Ano, pokud ji vyžaduje vaše státní příslušnost"],
+          ["Státní příslušnost, která potřebuje britské vízum", "Britské vízum (nebo vízum v rámci British-Irish Visa Scheme), ne ETA"],
+        ] } },
+        "Čeští občané potřebují pro cestu do Spojeného království UK ETA – viz [kdo potřebuje ETA](/cs/kdo-potrebuje-eta/).",
+      ] },
+      { h: "Žádná hraniční kontrola neznamená, že ETA nepotřebujete", blocks: [
+        "Spojené království, Irsko, Jersey, Guernsey a ostrov Man tvoří Common Travel Area (CTA, společný cestovní prostor). Podle GOV.UK na pozemní hranici mezi Irskem a Severním Irskem nikdy neprocházíte imigrační kontrolou.",
+        "To se týká kontrol, nikoli povolení. Ministerstvo vnitra (Home Office) ve svém přehledu o ETA (duben 2026) uvádí, že všichni, kdo přijíždějí do Spojeného království, včetně těch, kdo vstupují do Severního Irska, musí i nadále dodržovat britská imigrační pravidla (Immigration Rules), včetně získání ETA, pokud ji potřebují.",
+        "Stránky GOV.UK o ETA Severní Irsko zvlášť nezmiňují. ETA popisují jako povolení k cestě do Spojeného království, na Jersey, Guernsey nebo ostrov Man – a Severní Irsko je součástí Spojeného království.",
+      ] },
+      { h: "Pokud žijete v Irsku", blocks: [
+        "GOV.UK: ETA nepotřebujete, pokud jste ze země, jejíž občané ETA běžně potřebují, a do Spojeného království přijíždíte z Irska, Guernsey, Jersey nebo ostrova Man. Pokud je vám 16 let nebo více, mějte u sebe jeden z těchto dokladů:",
+        { ul: [
+          "Irský řidičský průkaz nebo irské povolení k výcviku v řízení (learner permit)",
+          "Medical card nebo GP visit card",
+          "Evropský průkaz zdravotního pojištění (European Health Insurance Card)",
+          "Irish Residence Permit (irské povolení k pobytu) nebo Permanent Residence Certificate",
+          "National Age Card nebo diplomatický průkaz",
+        ] },
+        "Doklad musí být originál vydaný irskými úřady a platný v době cesty. Děti mladší 16 let bydliště v Irsku prokazovat nemusí.",
+        "Výjimka platí jen pro cesty v rámci CTA. Podle pokynů Home Office musí osoby bez vízové povinnosti, které žijí v Irsku, získat ETA, pokud cestují do Spojeného království z místa mimo CTA – například letem z Paříže do Londýna.",
+        "Pokud vaše státní příslušnost vyžaduje britské vízum, bydliště v Irsku na tom nic nemění: před cestou do Spojeného království potřebujete vízum. Víza vydaná Irskem pro Spojené království neplatí, s výjimkou víz v rámci British-Irish Visa Scheme (BIVS).",
+      ] },
+      { h: "Občané Irska", blocks: [
+        "Občané Irska ETA nepotřebují. GOV.UK dodává, že osoba s dvojím občanstvím, která má irské (nebo britské) občanství, ETA získat nemůže a cestuje na irský nebo britský pas. V rámci CTA mohou občané Irska žít, pracovat a studovat ve Spojeném království a britští občané v Irsku.",
+        "Irská vláda (Department of Foreign Affairs) uvádí, že občané Irska a Spojeného království nemusí při cestách v rámci CTA mít u sebe pas, letecké společnosti ho však k nástupu do letadla často vyžadují.",
+      ] },
+      { h: "Ze Spojeného království dál do Irska", blocks: [
+        "UK ETA je povolení k cestě do Spojeného království a korunních závislých území (Jersey, Guernsey a ostrov Man). Irsko má vlastní imigrační pravidla. Irské ministerstvo zahraničí uvádí, že státní příslušníci zemí mimo EHP mají mít platný cestovní doklad a v případě potřeby irské vstupní nebo tranzitní vízum. Čeští občané jsou občany EU, přesto si před cestou ověřte u Irish Immigration Service (irský imigrační úřad), co platí ve vašem případě.",
+      ] },
+      { h: "Kde oficiální zdroje nejsou jednoznačné", blocks: [
+        { note: "GOV.UK nepopisuje, zda a jaké kontroly probíhají u návštěvníků, kteří přejíždějí z Irska do Severního Irska po silnici. Uvádí však, že povinnost ETA nadále platí. Pokud zde vaše situace popsána není, použijte webový chat GOV.UK k dotazům na ETA nebo nástroj [Check if you need a UK visa](https://www.gov.uk/check-uk-visa)." },
+      ] },
+    ],
+    faq: [
+      { q: "Potřebuji ETA do Irska?", a: "UK ETA je povolení pro Spojené království, Jersey, Guernsey a ostrov Man. Irská republika má vlastní pravidla vstupu a žádný oficiální zdroj neuvádí, že by tam UK ETA byla potřeba nebo platila. Ověřte si to u Irish Immigration Service. Pokud pokračujete do Severního Irska, pravidla ETA se na vás vztahují." },
+      { q: "Potřebuji ETA, když pojedu autem z Dublinu do Belfastu?", a: "Ano, pokud vaše státní příslušnost ETA vyžaduje a nežijete v Irsku – to platí i pro občany Česka. Na pozemní hranici imigrační kontrola není, ale podle Home Office musí všichni, kdo vstupují do Severního Irska, dodržovat britská imigrační pravidla, včetně získání ETA, pokud ji potřebují." },
+      { q: "Žiji v Irsku. Potřebuji UK ETA?", a: "Ne, pokud cestujete do Spojeného království z Irska, Jersey, Guernsey nebo ostrova Man, v Irsku žijete legálně a máte u sebe originální irský doklad, například Irish Residence Permit nebo irský řidičský průkaz (od 16 let). Pokud cestujete do Spojeného království z místa mimo Common Travel Area, ETA potřebujete." },
+      { q: "Potřebují občané Irska UK ETA?", a: "Ne. Občané Irska ETA nepotřebují. Pokud máte irské občanství a k tomu ještě jiné, podle GOV.UK ETA získat nemůžete: cestujte na platný irský pas." },
+    ],
+    sources: [
+      { label: "GOV.UK – When you do not need an ETA (včetně obyvatel Irska)", url: "https://www.gov.uk/eta/when-not-need-eta" },
+      { label: "Home Office – ETA factsheet, duben 2026 (Severní Irsko)", url: "https://homeofficemedia.blog.gov.uk/electronic-travel-authorisation-eta-factsheet-april-2026/" },
+      { label: "GOV.UK – Travelling to the UK from Ireland, Isle of Man, Guernsey or Jersey", url: "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey" },
+      { label: "GOV.UK – ETA: Irish resident exemption (pokyny pro úředníky)", url: "https://www.gov.uk/government/publications/electronic-travel-authorisation-irish-resident-exemption-caseworker-guidance" },
+      { label: "Irská vláda (DFA) – Brexit and You: Northern Ireland", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-and-you-northern-ireland/" },
+      { label: "Irská vláda (DFA) – Brexit: Frequently Raised Topics", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-frequently-raised-topics/" },
+      { label: "Irish Immigration Service (irský imigrační úřad)", url: "https://www.irishimmigration.ie/" },
+    ],
+    checked: "2026-12-08",
+  },
+
   "transit": {
     slug: "transit-pres-britanii",
     group: "eta",

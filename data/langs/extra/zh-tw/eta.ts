@@ -378,6 +378,147 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
     ],
   },
 
+  "photo-requirements": {
+    slug: "uk-eta-photo-requirements",
+    group: "eta",
+    title: "UK ETA 照片規定：尺寸、背景與檔案格式（依 GOV.UK）｜2026",
+    description: "UK ETA 臉部照片須為彩色 JPG、至少 600×750 像素、50KB～6MB、淺色素面背景，不可使用濾鏡。照片不符規定，申請可能延誤或被拒。",
+    h1: "UK ETA 照片規定",
+    lead: "每一份 UK ETA 申請都需要申請人臉部的數位照片。GOV.UK 規定照片必須符合臉部數位照片的規則：彩色且對焦清楚、至少 600 × 750 像素、檔案大小 50KB～6MB、JPG 格式，並以淺色的素面背景拍攝。照片不符規定時，申請可能延誤或被拒。",
+    card: "尺寸、檔案格式、背景、眼鏡與兒童照片：官方照片規定整理",
+    sections: [
+      { h: "申請時需要哪些照片", blocks: [
+        "GOV.UK 列出兩種照片：旅行時所持護照的照片，以及申請人的臉部照片。本頁說明的是臉部照片。",
+        { ul: [
+          "使用 UK ETA App 時，以手機相機掃描護照並拍攝臉部照片。",
+          "在網站上申請時，上傳臉部照片，並須遵守 GOV.UK 的臉部數位照片規定。",
+          "代不在身邊的人申請時，必須在網站上申請，並準備對方的護照照片與臉部照片。",
+        ] },
+        { note: "GOV.UK：申請人的臉部照片不符規定時，申請可能延誤或被拒。被拒後需要重新申請並再次支付費用（£20），已付費用不予退還。" },
+        { note: "台灣護照適用 UK ETA 的前提，是護照上載有國民身分證統一編號。沒有記載的話不適用 ETA，需要辦簽證，詳見 [Check if you need a UK visa](https://www.gov.uk/check-uk-visa)。" },
+        "App 的使用方式請見 [UK ETA App](/zh-tw/uk-eta-app/)，完整申請流程請見 [UK ETA 申請方法](/zh-tw/how-to-apply/)。",
+      ] },
+      { h: "檔案格式與大小", blocks: [
+        { table: { head: ["項目", "GOV.UK 規定"], rows: [
+          ["尺寸", "寬至少 600 像素、高至少 750 像素"],
+          ["檔案大小", "至少 50KB，不超過 6MB"],
+          ["檔案格式", "JPG 或 JPEG"],
+          ["方向", "直式；不可左右鏡像或翻轉"],
+          ["色彩與畫質", "彩色、清晰且對焦，在光線充足的室內拍攝"],
+          ["修圖", "不可經軟體或其他方式修改，例如不可使用濾鏡"],
+        ] } },
+        "GOV.UK 說明照片可以用手機或平板拍攝。由於這是數位照片而非沖洗的實體照片，規定中沒有以公釐表示的尺寸。",
+      ] },
+      { h: "照片中必須呈現的內容", blocks: [
+        { ul: [
+          "頭部、肩膀與上半身",
+          "淺色的素面背景，且與本人有明顯對比",
+          "畫面中沒有其他人或物品",
+          "臉部清楚可見，正面直視鏡頭",
+          "表情自然平靜、嘴巴閉合，眼睛張開且清楚可見",
+          "頭髮不遮住眼睛，臉上與身後沒有陰影，沒有紅眼",
+          "除宗教或醫療原因外，不戴帽子或頭巾等頭部遮蓋物",
+          "肩膀與上半身有穿著衣物",
+        ] },
+        "照片必須是拍攝本人，而不是拍攝證件：不可以是翻拍或掃描其他照片，也不可以與護照或身分證上的照片相同。",
+        "GOV.UK 建議請別人幫忙拍照，這有助於降低照片被退回的機會。",
+      ] },
+      { h: "眼鏡", blocks: [
+        "非必要請不要戴眼鏡。如果必須戴，不可以是太陽眼鏡或有色鏡片，眼睛也不可被鏡框、眩光、反光或陰影遮住。",
+      ] },
+      { h: "嬰幼兒與兒童的照片", blocks: [
+        "包括嬰兒在內，每位兒童都需要自己的 ETA，因此也各需一張臉部照片。孩子的護照同樣要確認載有國民身分證統一編號。為家人申請的方式請見 [兒童與家庭的 UK ETA](/zh-tw/children-and-families/)。",
+        { ul: [
+          "照片中只能有孩子一人。嬰兒不可拿著玩具或含奶嘴。",
+          "未滿 6 歲的兒童不必直視鏡頭，也不必保持平靜表情。",
+          "未滿 1 歲的嬰兒不必睜開眼睛。可以用手扶住頭部，但手不能出現在照片中。",
+          "未滿 1 歲的嬰兒，請讓他躺在淺色素面的床單上，從上方拍攝。",
+        ] },
+      ] },
+    ],
+    faq: [
+      { q: "可以用護照照片申請 UK ETA 嗎？", a: "不行。GOV.UK 規定臉部照片不可與護照或身分證上的照片相同，也不可翻拍或掃描其他照片。請重新拍攝。" },
+      { q: "可以用手機拍 ETA 照片嗎？", a: "可以。GOV.UK 說明照片可以用手機或平板拍攝。使用 UK ETA App 時，會在申請過程中直接用手機相機拍攝。" },
+      { q: "背景一定要白色嗎？", a: "GOV.UK 要求的是與本人有明顯對比的淺色素面背景，並沒有規定一定要純白。" },
+      { q: "照片不符規定會怎樣？", a: "依 GOV.UK 說明，申請可能延誤或被拒。被拒的話需要重新申請，費用不予退還。" },
+    ],
+    sources: [
+      { label: "GOV.UK – Apply for an ETA", url: "https://www.gov.uk/eta/apply" },
+      { label: "GOV.UK – Take a photo of your face for a visa application or permission", url: "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission" },
+    ],
+    checked: "2026-12-08",
+  },
+
+  "northern-ireland-ireland": {
+    slug: "northern-ireland-ireland-eta",
+    group: "eta",
+    title: "去北愛爾蘭也需要 UK ETA：愛爾蘭旅行與 ETA 整理｜2026",
+    description: "北愛爾蘭屬於英國，適用 UK ETA 規定；愛爾蘭是另一個國家，入境規定不同。整理愛爾蘭居民的豁免條件。台灣護照須載有身分證統一編號才適用 ETA。",
+    h1: "北愛爾蘭、愛爾蘭與 UK ETA",
+    lead: "北愛爾蘭是英國的一部分。英國內政部（Home Office）表示，即使愛爾蘭與北愛爾蘭之間的陸路邊界沒有入境管制，所有進入北愛爾蘭的人仍須遵守英國移民規定，需要 ETA 的人也必須取得 ETA。愛爾蘭共和國則是另一個國家，入境依愛爾蘭的規定，而不是 UK ETA。",
+    card: "從都柏林到貝爾法斯特、住在愛爾蘭的人，以及 Common Travel Area",
+    sections: [
+      { h: "去愛爾蘭需要 UK ETA 嗎？", blocks: [
+        "UK ETA 是前往英國（包括北愛爾蘭）、澤西島、根西島與曼島的旅行許可。愛爾蘭共和國是另一個國家（歐盟成員國），有自己的入境規定。目前沒有任何官方資料表示入境愛爾蘭需要 UK ETA，或 UK ETA 可用於入境愛爾蘭。愛爾蘭的入境條件請向 [愛爾蘭移民局（Irish Immigration Service）](https://www.irishimmigration.ie/) 確認。",
+        "相對地，北愛爾蘭（例如貝爾法斯特）屬於英國。持載有國民身分證統一編號的台灣護照前往北愛爾蘭，同樣需要 UK ETA；護照上沒有記載的話不適用 ETA，需要辦理英國簽證。",
+      ] },
+      { h: "依情況整理", blocks: [
+        { table: { head: ["您的情況", "需要 UK ETA 嗎？"], rows: [
+          ["愛爾蘭或英國公民（含雙重國籍）", "不需要；具雙重國籍者無法取得 ETA"],
+          ["合法居住在愛爾蘭、屬於需要 ETA 的國籍，從愛爾蘭、澤西島、根西島或曼島前往英國", "不需要，但須攜帶證明居住在愛爾蘭的愛爾蘭文件（16 歲以上）"],
+          ["在愛爾蘭旅遊後，接著前往北愛爾蘭或大不列顛", "若您的國籍需要 ETA，就需要（台灣護照須載有國民身分證統一編號）"],
+          ["住在愛爾蘭，從 Common Travel Area 以外搭機前往英國", "若您的國籍需要 ETA，就需要"],
+          ["需要英國簽證的國籍（包括未載有國民身分證統一編號的台灣護照）", "需要英國簽證（或 British-Irish Visa Scheme 簽證），而不是 ETA"],
+        ] } },
+      ] },
+      { h: "沒有邊境檢查，不代表不需要 ETA", blocks: [
+        "英國、愛爾蘭、澤西島、根西島與曼島共同組成「共同旅行區」（Common Travel Area，CTA）。GOV.UK 表示，在愛爾蘭與北愛爾蘭之間的陸路邊界，旅客不會經過入境管制。",
+        "這說的是有沒有檢查，而不是需不需要許可。英國內政部在 ETA 說明資料（2026 年 4 月）中表示，所有抵達英國的人，包括進入北愛爾蘭的人，仍須依英國移民規定入境，需要 ETA 的人也必須取得 ETA。",
+        "GOV.UK 的 ETA 頁面沒有單獨提到北愛爾蘭，而是把 ETA 說明為前往英國、澤西島、根西島或曼島的許可——北愛爾蘭是英國的一部分。",
+      ] },
+      { h: "住在愛爾蘭的人", blocks: [
+        "GOV.UK：若您的國籍原本需要 ETA，但您住在愛爾蘭，並從愛爾蘭、根西島、澤西島或曼島進入英國，就不需要 ETA。16 歲以上請攜帶下列文件之一：",
+        { ul: [
+          "愛爾蘭駕照（Irish driving licence）或學習駕照（Irish learner permit）",
+          "Medical card 或 GP visit card",
+          "歐洲健康保險卡（European Health Insurance Card）",
+          "愛爾蘭居留許可（Irish Residence Permit）或永久居留證明（Permanent Residence Certificate）",
+          "National Age Card 或外交身分證（diplomatic identity card）",
+        ] },
+        "文件必須是愛爾蘭政府核發的正本，且在旅行時仍然有效。未滿 16 歲者不需要提出居住在愛爾蘭的證明。",
+        "這項豁免只適用於在 CTA 內的移動。依內政部的指引，住在愛爾蘭的免簽國籍者，若從 CTA 以外前往英國（例如從巴黎飛往倫敦），仍須取得 ETA。",
+        "如果您的國籍需要英國簽證，住在愛爾蘭也不會改變這一點：前往英國前必須先辦好簽證。愛爾蘭核發的簽證不能用於英國，但依 British-Irish Visa Scheme（BIVS，英愛簽證計畫）核發的簽證除外。",
+      ] },
+      { h: "愛爾蘭公民", blocks: [
+        "愛爾蘭公民不需要 ETA。GOV.UK 補充，同時擁有愛爾蘭（或英國）國籍的雙重國籍者無法取得 ETA，應持愛爾蘭或英國護照旅行。在 CTA 之下，愛爾蘭公民可以在英國居住、工作與就學，英國公民在愛爾蘭亦同。",
+        "愛爾蘭政府（外交部，Department of Foreign Affairs）表示，愛爾蘭與英國公民在 CTA 內移動時不一定要攜帶護照，但航空公司在許多情況下會要求出示護照才能登機。",
+      ] },
+      { h: "從英國前往愛爾蘭", blocks: [
+        "UK ETA 是前往英國與皇家屬地（澤西島、根西島、曼島）的許可。愛爾蘭有自己的入境規定。愛爾蘭外交部表示，非 EEA 國籍者應持有效的旅行證件，必要時還需要愛爾蘭入境簽證或過境簽證。出發前請向 [愛爾蘭移民局](https://www.irishimmigration.ie/) 確認。",
+      ] },
+      { h: "官方資料沒有明確說明的部分", blocks: [
+        { note: "GOV.UK 並未說明從愛爾蘭經陸路進入北愛爾蘭的旅客會受到什麼樣的檢查（或是否會受檢查）。官方明確表示的是：ETA 的要求仍然適用。如果您的情況不在本頁範圍內，請使用 GOV.UK 的 ETA 線上客服（webchat），或 [Check if you need a UK visa](https://www.gov.uk/check-uk-visa) 工具確認。" },
+        "誰需要 ETA、誰可以豁免，另請參考 [誰需要 UK ETA？](/zh-tw/who-needs-an-eta/)。",
+      ] },
+    ],
+    faq: [
+      { q: "從都柏林開車到貝爾法斯特需要 ETA 嗎？", a: "若您的國籍需要 ETA（台灣護照須載有國民身分證統一編號），且不住在愛爾蘭，就需要。陸路邊界沒有入境管制，但英國內政部表示，所有進入北愛爾蘭的人都必須遵守英國移民規定，需要 ETA 的人也必須取得 ETA。" },
+      { q: "我住在愛爾蘭，需要 UK ETA 嗎？", a: "若您合法居住在愛爾蘭，並攜帶愛爾蘭居留許可（Irish Residence Permit）或愛爾蘭駕照等愛爾蘭政府核發的文件正本（16 歲以上），從愛爾蘭、澤西島、根西島或曼島前往英國時不需要。從 Common Travel Area 以外前往英國時則需要 ETA。" },
+      { q: "去愛爾蘭需要 UK ETA 嗎？", a: "沒有官方資料這麼說。UK ETA 適用於英國、澤西島、根西島與曼島；入境愛爾蘭依愛爾蘭的規定。請向愛爾蘭移民局（Irish Immigration Service）確認。" },
+      { q: "愛爾蘭公民需要 UK ETA 嗎？", a: "不需要。如果您是愛爾蘭公民且同時擁有其他國籍，GOV.UK 表示您無法取得 ETA，請持有效的愛爾蘭護照旅行。" },
+    ],
+    sources: [
+      { label: "GOV.UK – When you do not need an ETA（含住在愛爾蘭的情況）", url: "https://www.gov.uk/eta/when-not-need-eta" },
+      { label: "Home Office – ETA factsheet（2026 年 4 月，北愛爾蘭）", url: "https://homeofficemedia.blog.gov.uk/electronic-travel-authorisation-eta-factsheet-april-2026/" },
+      { label: "GOV.UK – Travelling to the UK from Ireland, Isle of Man, Guernsey or Jersey", url: "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey" },
+      { label: "GOV.UK – ETA: Irish resident exemption (caseworker guidance)", url: "https://www.gov.uk/government/publications/electronic-travel-authorisation-irish-resident-exemption-caseworker-guidance" },
+      { label: "愛爾蘭政府（外交部）– Brexit and You: Northern Ireland", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-and-you-northern-ireland/" },
+      { label: "愛爾蘭政府（外交部）– Brexit: Frequently Raised Topics", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-frequently-raised-topics/" },
+      { label: "Irish Immigration Service（愛爾蘭移民局）", url: "https://www.irishimmigration.ie/" },
+    ],
+    checked: "2026-12-08",
+  },
+
   "transit": {
     slug: "transit-through-the-uk",
     group: "eta",

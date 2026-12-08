@@ -26,6 +26,8 @@ const sections = [
       { href: "/eta-info/expiration/", label: "Giltighetstid" },
       { href: "/eta-info/status-check/", label: "Kontrollera ansökans status" },
       { href: "/eta-info/required-documents/", label: "Nödvändiga dokument" },
+      { href: "/eta-info/photo-requirements/", label: "Foto till UK ETA" },
+      { href: "/eta-info/northern-ireland-ireland/", label: "Irland, Nordirland och UK ETA" },
       { href: "/eta-info/official-gov-uk/", label: "Officiella webbplatsen GOV.UK" },
       { href: "/eta-info/mobile-app/", label: "Mobilapp" },
       { href: "/eta-info/transit/", label: "Transit genom Storbritannien" },

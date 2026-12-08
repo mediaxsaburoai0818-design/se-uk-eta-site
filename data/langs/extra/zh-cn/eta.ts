@@ -24,6 +24,7 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
         { note: `中国大陆护照不在 ETA 的适用范围内：在英国的规则中，中国大陆护照无论旅行目的都需要事先办理签证。请先用 GOV.UK 的${CHECK}工具确认，短期访问通常对应${SV}。${HK_MO}` },
         "ETA 适用于免签国家和地区的公民以短期目的前往英国的情形：观光、商务出行或短期学习。以下关于 ETA 的说明，供了解制度本身、以及辨别网上说法是否适用于自己之用。",
         { note: "持 ETA 出行时，每位旅客（包括婴儿和儿童）都需要各自的 ETA。" },
+        "前往北爱尔兰（贝尔法斯特等）或从爱尔兰入境英国时规则如何，见[北爱尔兰、爱尔兰与英国签证](/zh-cn/northern-ireland-and-ireland/)。",
       ] },
       { h: "哪些人无需 ETA", blocks: [
         { ul: [
@@ -396,6 +397,67 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
       SRC_CHECK,
       SRC_SV,
     ],
+  },
+
+  "northern-ireland-ireland": {
+    slug: "northern-ireland-and-ireland",
+    group: "eta",
+    title: "去北爱尔兰需要什么？中国大陆护照需办英国签证，不是 ETA｜2026",
+    description: "北爱尔兰属于英国：中国大陆护照前往北爱尔兰需要英国签证，不适用 ETA；居住在爱尔兰也不能豁免。爱尔兰签证不能用于英国（BIVS 签证除外）。",
+    h1: "北爱尔兰、爱尔兰与英国签证（中国大陆护照）",
+    lead: "北爱尔兰是英国的一部分。中国大陆护照属于需要签证的国籍，前往北爱尔兰与前往英国其他地区一样，需要事先办理英国签证，不适用 UK ETA。爱尔兰与北爱尔兰之间的陆路边界没有入境管制，但英国内政部（Home Office）表示，进入北爱尔兰的所有人仍须遵守英国的移民规定。爱尔兰共和国是另一个国家，入境按爱尔兰的规定办理。",
+    card: "从都柏林去贝尔法斯特、居住在爱尔兰、爱尔兰签证能否用于英国",
+    sections: [
+      { h: "简要结论", blocks: [
+        { note: `中国大陆护照无法申请 UK ETA。无论是前往伦敦还是贝尔法斯特，都需要先办理英国签证。请用 GOV.UK 的${CHECK}工具按实际行程确认，短期访问通常对应${SV}。${HK_MO}` },
+        { table: { head: ["你的情况（中国大陆护照）", "需要什么"], rows: [
+          ["从中国直接前往北爱尔兰或英国其他地区", "英国签证（不是 ETA）"],
+          ["先到爱尔兰旅行，再经陆路前往北爱尔兰", "英国签证；边界没有入境管制，但英国移民规定照样适用"],
+          ["合法居住在爱尔兰，从爱尔兰前往英国", "仍需英国签证；居住在爱尔兰不能豁免签证要求"],
+          ["持有爱尔兰签发的普通签证", "不能用于英国；只有 British-Irish Visa Scheme（BIVS）签证例外"],
+          ["从英国前往爱尔兰", "按爱尔兰的入境规定办理，请向爱尔兰移民局确认"],
+        ] } },
+      ] },
+      { h: "北爱尔兰属于英国，按英国规则办理", blocks: [
+        "英国、爱尔兰、泽西岛、根西岛和马恩岛共同组成“共同旅行区”（Common Travel Area，CTA）。GOV.UK 表示，在爱尔兰与北爱尔兰之间的陆路边界，不会经过入境管制。",
+        "没有检查，不等于不需要许可。英国内政部在 ETA 情况说明（factsheet，2026 年 4 月）中表示，所有抵达英国的人，包括进入北爱尔兰的人，仍须按照英国移民规定入境。对中国大陆护照持有人来说，这意味着需要有效的英国签证。",
+        "GOV.UK 还说明：没有有效英国签证或 BIVS 签证的签证国籍旅客，需要事先取得入境许可。",
+      ] },
+      { h: "居住在爱尔兰也需要英国签证", blocks: [
+        "GOV.UK 的 ETA 页面提到“居住在爱尔兰者”的豁免，但这项豁免只针对原本需要 ETA 的免签国籍，并且只适用于从爱尔兰、根西岛、泽西岛或马恩岛进入英国的情形。中国大陆护照不在其中。",
+        "GOV.UK 在同一处写明：如果你来自需要签证的国家，必须在前往英国之前申请签证（If you're from a country that needs a visa, you'll need to apply for a visa before travelling to the UK）。因此，即使持有爱尔兰居留许可（Irish Residence Permit），中国大陆护照持有人前往北爱尔兰或英国其他地区，仍需英国签证。",
+      ] },
+      { h: "爱尔兰签证能否用于英国", blocks: [
+        "GOV.UK 表示，爱尔兰签发的签证不能用于前往英国，唯一的例外是依 British-Irish Visa Scheme（BIVS，英爱签证计划）签发的签证。持普通爱尔兰签证从都柏林前往贝尔法斯特，并不等于取得了英国的入境许可。",
+        `短期访问英国的签证要求与申请方法，请参考本站的 [英国访客签证（Standard Visitor visa）](/zh-cn/uk-standard-visitor-visa/) 说明，并以 GOV.UK 为准。`,
+      ] },
+      { h: "入境爱尔兰按爱尔兰的规定", blocks: [
+        "爱尔兰共和国是欧盟成员国，有自己的入境规定。爱尔兰外交部（Department of Foreign Affairs）表示，非 EEA 国籍者应持有效的旅行证件，并在需要时持有爱尔兰入境签证或过境签证。英国签证与爱尔兰的入境要求是两回事，出发前请向 [爱尔兰移民局（Irish Immigration Service）](https://www.irishimmigration.ie/) 确认。",
+        "爱尔兰政府还说明，爱尔兰与英国公民在 CTA 内往来不一定要携带护照，但许多航空公司要求出示护照才能登机。这一点适用于英爱两国公民，与中国大陆护照的签证要求无关。",
+      ] },
+      { h: "官方资料没有明确说明的部分", blocks: [
+        { note: `GOV.UK 没有说明从爱尔兰经陆路进入北爱尔兰的旅客会受到什么样的检查（或是否会被检查）。官方明确的是：英国的移民规定照样适用。本站不对边界的实际检查情况作推测；如果你的情况不在本页范围内，请用${CHECK}确认。` },
+        "哪些人适用 ETA、哪些人需要签证，另请参考 [谁需要 UK ETA？](/zh-cn/who-needs-an-eta/)。",
+      ] },
+    ],
+    faq: [
+      { q: "中国大陆护照从都柏林开车去贝尔法斯特，需要办什么？", a: "需要英国签证。陆路边界没有入境管制，但英国内政部表示，进入北爱尔兰的所有人都必须遵守英国移民规定。中国大陆护照不适用 ETA，请事先办理英国签证。" },
+      { q: "我住在爱尔兰，去北爱尔兰还要办英国签证吗？", a: "要。GOV.UK 的“居住在爱尔兰”豁免只针对原本需要 ETA 的免签国籍；来自需要签证国家的人，必须在前往英国之前申请签证。居住在爱尔兰不改变这一点。" },
+      { q: "爱尔兰签证可以去北爱尔兰吗？", a: "普通爱尔兰签证不行。GOV.UK 表示，爱尔兰签发的签证不能用于前往英国（包括北爱尔兰），只有 British-Irish Visa Scheme（BIVS）签证例外。" },
+      { q: "去爱尔兰需要 UK ETA 或英国签证吗？", a: "没有官方资料说入境爱尔兰需要 UK ETA 或英国签证。入境爱尔兰按爱尔兰的规定办理，请向爱尔兰移民局（Irish Immigration Service）确认。" },
+    ],
+    sources: [
+      { label: "GOV.UK – When you do not need an ETA（含居住在爱尔兰的情况）", url: "https://www.gov.uk/eta/when-not-need-eta" },
+      { label: "Home Office – ETA factsheet（2026 年 4 月，北爱尔兰）", url: "https://homeofficemedia.blog.gov.uk/electronic-travel-authorisation-eta-factsheet-april-2026/" },
+      { label: "GOV.UK – Travelling to the UK from Ireland, Isle of Man, Guernsey or Jersey", url: "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey" },
+      { label: "GOV.UK – ETA: Irish resident exemption (caseworker guidance)", url: "https://www.gov.uk/government/publications/electronic-travel-authorisation-irish-resident-exemption-caseworker-guidance" },
+      { label: "爱尔兰政府（外交部）– Brexit and You: Northern Ireland", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-and-you-northern-ireland/" },
+      { label: "爱尔兰政府（外交部）– Brexit: Frequently Raised Topics", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-frequently-raised-topics/" },
+      { label: "Irish Immigration Service（爱尔兰移民局）", url: "https://www.irishimmigration.ie/" },
+      SRC_CHECK,
+      SRC_SV,
+    ],
+    checked: "2026-12-08",
   },
 
   "transit": {

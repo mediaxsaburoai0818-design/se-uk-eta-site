@@ -366,6 +366,142 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
     ],
   },
 
+  "photo-requirements": {
+    slug: "eta-foto-kovetelmenyek",
+    group: "eta",
+    title: "UK ETA fotó követelmények 2026: méret, háttér és a GOV.UK szabályai",
+    description: "Az UK ETA arcképe a GOV.UK szerint: színes JPG, legalább 600×750 pixel, 50 KB–6 MB, egyszínű világos háttér, szűrő nélkül. A hibás fotó késleltetheti az ETA-t.",
+    h1: "UK ETA: a fotóra vonatkozó követelmények",
+    lead: "Minden UK ETA-kérelemhez digitális fénykép kell a kérelmező arcáról. A GOV.UK szerint a fotónak meg kell felelnie a digitális arcképekre vonatkozó szabályoknak: színes, éles, legalább 600 × 750 pixeles, 50 KB és 6 MB közötti, JPG formátumú, egyszínű világos háttér előtt készült kép. Ha a fotó nem felel meg a szabályoknak, a kérelem elbírálása késhet, vagy a kérelmet elutasíthatják.",
+    card: "Méret, fájlformátum, háttér, szemüveg és gyerekek: a hivatalos fotószabályok",
+    sections: [
+      { h: "Milyen fotókat kér a kérelem", blocks: [
+        "A GOV.UK két fotót említ: egy fotót az útlevélről, amellyel utazik, és egy fotót a kérelmező arcáról. Ez az oldal az arcképről szól.",
+        { ul: [
+          "Az [UK ETA alkalmazásban](/hu/uk-eta-alkalmazas/) a telefon kamerájával szkenneli be az útlevelet, és készíti el az arcképet.",
+          "Online igényléskor fel kell töltenie egy fotót az arcáról. A fotónak meg kell felelnie a GOV.UK digitális arcképekre vonatkozó szabályainak.",
+          "Ha olyan személy helyett igényel, aki nincs Önnel, online kell igényelnie, és szükség van az útlevelének és az arcának fotójára.",
+        ] },
+        { note: "GOV.UK: ha a kérelmező arcképe nem felel meg a szabályoknak, a kérelem elbírálása késhet, vagy a kérelmet elutasíthatják. Elutasítás esetén újra kell igényelni, és a díjat ismét meg kell fizetni – a díjat nem térítik vissza." },
+      ] },
+      { h: "Fájlformátum és méret", blocks: [
+        { table: { head: ["Követelmény", "A GOV.UK szabálya"], rows: [
+          ["Méret", "Legalább 600 pixel széles és 750 pixel magas"],
+          ["Fájlméret", "Legalább 50 KB, legfeljebb 6 MB"],
+          ["Fájltípus", "JPG vagy JPEG"],
+          ["Tájolás", "Álló; nem lehet tükrözött vagy elforgatott"],
+          ["Szín és minőség", "Színes, tiszta és éles, jól megvilágított helyiségben készült"],
+          ["Szerkesztés", "Szoftverrel vagy más módon nem módosított, például szűrő nélkül"],
+        ] } },
+        "A GOV.UK szerint a fotó telefonnal vagy táblagéppel is elkészíthető. Milliméterben megadott méretet nem ír elő, mert digitális fotóról van szó, nem nyomtatott képről.",
+      ] },
+      { h: "Mit kell mutatnia a fotónak", blocks: [
+        { ul: [
+          "A fejét, a vállát és a felsőtestét",
+          "Egyszínű világos hátteret, amelytől jól elkülönül",
+          "Más személy vagy tárgy ne legyen a képen",
+          "Az arca jól látható legyen, és egyenesen a kamerába nézzen",
+          "Semleges arckifejezés, csukott száj, nyitott és látható szemek",
+          "Ne lógjon haj a szemébe, ne legyen árnyék az arcán vagy Ön mögött, és ne legyen vörösszem-hatás",
+          "Fejfedő nélkül, kivéve, ha vallási vagy egészségügyi okból viseli",
+          "A váll és a felsőtest legyen ruhával fedve",
+        ] },
+        "A fotónak Önt kell ábrázolnia, nem egy dokumentumot: nem lehet egy másik fénykép szkennelt vagy lefotózott változata, és nem lehet ugyanaz a kép, amely az útlevelében vagy a személyi igazolványában szerepel.",
+        "A GOV.UK azt javasolja, hogy a fotót más készítse el Önről, mert így kisebb az esélye, hogy elutasítják.",
+      ] },
+      { h: "Szemüveg", blocks: [
+        "Ne viseljen szemüveget, hacsak nem muszáj. Ha muszáj, nem lehet napszemüveg vagy színezett szemüveg, és a szemét nem takarhatja a keret, a csillogás, a tükröződés vagy az árnyék.",
+      ] },
+      { h: "Csecsemők és gyerekek fotója", blocks: [
+        "Minden gyermeknek, a csecsemőknek is, saját ETA-ra van szüksége, így saját arcképre is. Lásd még: [gyerekek és család](/hu/gyerekek-es-csalad/).",
+        { ul: [
+          "A gyermek egyedül legyen a képen. A csecsemő nem tarthat játékot, és nem lehet cumi a szájában.",
+          "A 6 év alatti gyermeknek nem kell egyenesen a kamerába néznie, és nem kell semleges arckifejezést vágnia.",
+          "Az 1 év alatti gyermek szemének nem kell nyitva lennie. A fejét megtámaszthatja a kezével, de a keze nem látszhat.",
+          "Az 1 év alatti gyermeket fektesse egyszínű világos lepedőre, és felülről fényképezze le.",
+        ] },
+      ] },
+    ],
+    faq: [
+      { q: "Használhatom az útlevélfotómat az UK ETA-hoz?", a: "Nem. A GOV.UK szerint az arckép nem lehet ugyanaz a fénykép, amely az útlevelében vagy a személyi igazolványában szerepel, és nem lehet egy másik fotó szkennelt vagy lefotózott változata. Készítsen új fotót." },
+      { q: "Elkészíthetem az ETA-fotót telefonnal?", a: "Igen. A GOV.UK szerint a fotó telefonnal vagy táblagéppel is elkészíthető. Az UK ETA alkalmazásban a kérelem kitöltése közben a telefon kamerájával készül." },
+      { q: "Fehérnek kell lennie a háttérnek?", a: "A GOV.UK egyszínű világos hátteret kér, amelytől jól elkülönül. Tiszta fehér hátteret nem ír elő." },
+      { q: "Mi történik, ha a fotót nem fogadják el?", a: "A GOV.UK szerint a kérelem elbírálása késhet, vagy a kérelmet elutasíthatják. Elutasítás esetén újra kell igényelni, és a díjat nem térítik vissza." },
+    ],
+    sources: [
+      { label: "GOV.UK – Apply for an ETA", url: "https://www.gov.uk/eta/apply" },
+      { label: "GOV.UK – Take a photo of your face for a visa application or permission (az arcképre vonatkozó szabályok)", url: "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission" },
+    ],
+    checked: "2026-12-08",
+  },
+
+  "northern-ireland-ireland": {
+    slug: "eszak-irorszag-es-irorszag",
+    group: "eta",
+    title: "Kell ETA Írországba? Az UK ETA Észak-Írországra érvényes – Írországnak saját szabályai vannak (2026)",
+    description: "Az UK ETA az Egyesült Királyságba, így Észak-Írországba is szóló engedély, Írországba nem. Az ír állampolgárok és az Írországban élők mentesülhetnek.",
+    h1: "Észak-Írország, Írország és az UK ETA",
+    lead: "Az UK ETA utazási engedély az Egyesült Királyságba (amelynek Észak-Írország is része), Jerseyre, Guernseyre és a Man-szigetre. Az Ír Köztársaság önálló állam és EU-tagország, saját beutazási szabályokkal, és egyetlen hivatalos forrás sem állítja, hogy Írországba UK ETA kellene, vagy hogy ott érvényes lenne. Észak-Írországra viszont az ETA-szabályok vonatkoznak, bár az Írország és Észak-Írország közötti szárazföldi határon nincs bevándorlási ellenőrzés.",
+    card: "Dublinból Belfastba, írországi lakóhely és a Common Travel Area",
+    sections: [
+      { h: "Röviden", blocks: [
+        { table: { head: ["Az Ön helyzete", "Kell UK ETA?"], rows: [
+          ["Csak az Ír Köztársaságba utazik", "Az UK ETA nem vonatkozik Írországra – nézze meg az ír beutazási szabályokat"],
+          ["Ír vagy brit állampolgár (kettős állampolgárság esetén is)", "Nem – kettős állampolgár nem kaphat ETA-t"],
+          ["Jogszerűen Írországban él, az állampolgársága ETA-köteles, és Írországból, Jerseyről, Guernseyről vagy a Man-szigetről utazik az Egyesült Királyságba", "Nem, de vigyen magával ír okmányt, amely igazolja, hogy Írországban él (16 éves kortól)"],
+          ["Nyaralás Írországban, majd tovább Észak-Írországba vagy az Egyesült Királyság más részére", "Igen, ha az állampolgársága ETA-köteles – ez a magyar állampolgárokra is vonatkozik"],
+          ["Írországban él, és a Common Travel Area-n kívülről repül az Egyesült Királyságba", "Igen, ha az állampolgársága ETA-köteles"],
+          ["Olyan állampolgárság, amelynek brit vízum kell", "Brit vízum (vagy British-Irish Visa Scheme szerinti vízum), nem ETA"],
+        ] } },
+        "A magyar állampolgároknak UK ETA kell az Egyesült Királyságba utazáshoz – lásd: [kinek kell ETA](/hu/kinek-kell-eta/).",
+      ] },
+      { h: "Az, hogy nincs határellenőrzés, nem jelenti, hogy nem kell ETA", blocks: [
+        "Az Egyesült Királyság, Írország, Jersey, Guernsey és a Man-sziget alkotja a Common Travel Area-t (CTA, közös utazási térség). A GOV.UK szerint az Írország és Észak-Írország közötti szárazföldi határon soha nem kell bevándorlási ellenőrzésen áthaladni.",
+        "Ez az ellenőrzésről szól, nem az engedélyről. A brit belügyminisztérium (Home Office) az ETA-ról szóló tájékoztatójában (2026. április) kimondja, hogy mindenkinek, aki az Egyesült Királyságba érkezik – azoknak is, akik Észak-Írországba lépnek be –, továbbra is be kell tartania a brit bevándorlási szabályokat (Immigration Rules), beleértve az ETA beszerzését, ha szükséges.",
+        "A GOV.UK ETA-oldalai Észak-Írországot külön nem említik. Az ETA-t az Egyesült Királyságba, Jerseyre, Guernseyre vagy a Man-szigetre szóló utazási engedélyként írják le – Észak-Írország pedig az Egyesült Királyság része.",
+      ] },
+      { h: "Ha Írországban él", blocks: [
+        "GOV.UK: nincs szüksége ETA-ra, ha olyan országból származik, amelynek állampolgárai rendes esetben ETA-kötelesek, és Írországból, Guernseyről, Jerseyről vagy a Man-szigetről lép be az Egyesült Királyságba. Ha elmúlt 16 éves, vigye magával az alábbi okmányok egyikét:",
+        { ul: [
+          "Ír vezetői engedély vagy ír tanulói vezetői engedély (learner permit)",
+          "Medical card vagy GP visit card",
+          "Európai egészségbiztosítási kártya (European Health Insurance Card)",
+          "Irish Residence Permit (ír tartózkodási engedély) vagy Permanent Residence Certificate",
+          "National Age Card vagy diplomata-igazolvány",
+        ] },
+        "Az okmánynak az ír hatóságok által kiállított eredetinek kell lennie, és az utazás idején érvényesnek. A 16 év alatti gyermekeknek nem kell igazolniuk, hogy Írországban élnek.",
+        "A mentesség csak a CTA-n belüli utazásra vonatkozik. A Home Office útmutatója szerint az Írországban élő, vízummentes országbeli állampolgároknak ETA-t kell szerezniük, ha a CTA-n kívülről utaznak az Egyesült Királyságba – például Párizsból Londonba repülve.",
+        "Ha az állampolgársága brit vízumköteles, az írországi lakóhely ezen nem változtat: az Egyesült Királyságba utazás előtt vízumra van szüksége. Az Írország által kiadott vízumok nem érvényesek az Egyesült Királyságba, kivéve a British-Irish Visa Scheme (BIVS) keretében kiadott vízumokat.",
+      ] },
+      { h: "Ír állampolgárok", blocks: [
+        "Az ír állampolgároknak nincs szükségük ETA-ra. A GOV.UK hozzáteszi, hogy az ír (vagy brit) állampolgársággal is rendelkező kettős állampolgár nem kaphat ETA-t, és ír vagy brit útlevéllel utazik. A CTA keretében az ír állampolgárok élhetnek, dolgozhatnak és tanulhatnak az Egyesült Királyságban, a brit állampolgárok pedig Írországban.",
+        "Az ír kormány (Department of Foreign Affairs) szerint az ír és brit állampolgároknak nem kötelező útlevelet magukkal vinniük a CTA-n belüli utazáskor, a légitársaságok azonban a beszálláshoz gyakran megkövetelik.",
+      ] },
+      { h: "Az Egyesült Királyságból tovább Írországba", blocks: [
+        "Az UK ETA az Egyesült Királyságba és a brit koronafüggőségekre (Jersey, Guernsey és a Man-sziget) szóló utazási engedély. Írországnak saját bevándorlási szabályai vannak. Az ír külügyminisztérium szerint az EGT-n kívüli országok állampolgárainak érvényes úti okmánnyal és szükség esetén ír beutazási vagy tranzitvízummal kell rendelkezniük. A magyar állampolgárok uniós polgárok, utazás előtt azonban ellenőrizze az Irish Immigration Service (ír bevándorlási hatóság) oldalán, mi vonatkozik Önre.",
+      ] },
+      { h: "Ahol a hivatalos források nem egyértelműek", blocks: [
+        { note: "A GOV.UK nem írja le, hogy van-e, és ha igen, milyen ellenőrzés azoknál a látogatóknál, akik közúton lépnek át Írországból Észak-Írországba. Azt viszont kimondja, hogy az ETA-kötelezettség továbbra is érvényes. Ha az Ön helyzetére itt nem talál választ, használja a GOV.UK ETA-kérdésekre szolgáló webes csevegőjét, vagy a [Check if you need a UK visa](https://www.gov.uk/check-uk-visa) eszközt." },
+      ] },
+    ],
+    faq: [
+      { q: "Kell ETA Írországba?", a: "Az UK ETA az Egyesült Királyságba, Jerseyre, Guernseyre és a Man-szigetre szóló engedély. Az Ír Köztársaságnak saját beutazási szabályai vannak, és egyetlen hivatalos forrás sem állítja, hogy ott UK ETA kellene vagy érvényes lenne. Ellenőrizze az Irish Immigration Service oldalán. Ha továbbutazik Észak-Írországba, az ETA-szabályok vonatkoznak Önre." },
+      { q: "Kell ETA, ha autóval megyek Dublinból Belfastba?", a: "Igen, ha az állampolgársága ETA-köteles, és nem Írországban él – ez a magyar állampolgárokra is vonatkozik. A szárazföldi határon nincs bevándorlási ellenőrzés, de a Home Office szerint mindenkinek, aki Észak-Írországba lép be, be kell tartania a brit bevándorlási szabályokat, beleértve az ETA beszerzését, ha szükséges." },
+      { q: "Írországban élek. Kell UK ETA?", a: "Nem, ha Írországból, Jerseyről, Guernseyről vagy a Man-szigetről utazik az Egyesült Királyságba, jogszerűen él Írországban, és magánál tart egy eredeti ír okmányt, például Irish Residence Permitet vagy ír vezetői engedélyt (16 éves kortól). Ha a Common Travel Area-n kívülről utazik az Egyesült Királyságba, ETA-ra van szüksége." },
+      { q: "Kell az ír állampolgároknak UK ETA?", a: "Nem. Az ír állampolgároknak nincs szükségük ETA-ra. Ha Ön ír állampolgár, és mellette más állampolgársága is van, a GOV.UK szerint nem kaphat ETA-t: érvényes ír útlevéllel utazzon." },
+    ],
+    sources: [
+      { label: "GOV.UK – When you do not need an ETA (az Írországban élőkre is)", url: "https://www.gov.uk/eta/when-not-need-eta" },
+      { label: "Home Office – ETA factsheet, 2026. április (Észak-Írország)", url: "https://homeofficemedia.blog.gov.uk/electronic-travel-authorisation-eta-factsheet-april-2026/" },
+      { label: "GOV.UK – Travelling to the UK from Ireland, Isle of Man, Guernsey or Jersey", url: "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey" },
+      { label: "GOV.UK – ETA: Irish resident exemption (ügyintézői útmutató)", url: "https://www.gov.uk/government/publications/electronic-travel-authorisation-irish-resident-exemption-caseworker-guidance" },
+      { label: "Ír kormány (DFA) – Brexit and You: Northern Ireland", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-and-you-northern-ireland/" },
+      { label: "Ír kormány (DFA) – Brexit: Frequently Raised Topics", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-frequently-raised-topics/" },
+      { label: "Irish Immigration Service (ír bevándorlási hatóság)", url: "https://www.irishimmigration.ie/" },
+    ],
+    checked: "2026-12-08",
+  },
+
   "transit": {
     slug: "atszallas-tranzit",
     group: "eta",

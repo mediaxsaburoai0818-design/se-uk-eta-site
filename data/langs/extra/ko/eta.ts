@@ -369,6 +369,146 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
     ],
   },
 
+  "photo-requirements": {
+    slug: "eta-sajin-gyujeong",
+    group: "eta",
+    title: "영국 ETA 사진 규정: 크기·배경·파일 형식 정리 (GOV.UK 기준) | 2026",
+    description: "영국 ETA 사진은 컬러 JPG, 600×750픽셀 이상, 50KB~6MB, 밝은 단색 배경이 기준입니다. 필터 보정은 안 됩니다. 규정에 맞지 않으면 심사가 지연되거나 거절될 수 있습니다.",
+    h1: "영국 ETA 사진 규정",
+    lead: "UK ETA를 신청할 때는 신청자 얼굴의 디지털 사진이 반드시 필요합니다. GOV.UK 기준으로 사진은 컬러이고 초점이 맞아야 하며, 600×750픽셀 이상, 50KB~6MB의 JPG 파일로, 밝은 색의 단색 배경에서 찍어야 합니다. 사진이 규정에 맞지 않으면 신청이 지연되거나 거절될 수 있습니다.",
+    card: "크기·파일 형식·배경·안경·아동 사진까지, 공식 사진 규정 정리",
+    sections: [
+      { h: "신청할 때 필요한 사진", blocks: [
+        "GOV.UK에 따르면 신청에는 두 가지 사진이 필요합니다. 여행에 사용할 여권 사진과 신청자 얼굴 사진입니다. 이 페이지에서는 얼굴 사진을 다룹니다.",
+        { ul: [
+          "UK ETA 앱에서는 휴대전화 카메라로 여권을 스캔하고 얼굴 사진을 찍습니다.",
+          "온라인으로 신청할 때는 얼굴 사진을 업로드합니다. 이때 GOV.UK의 얼굴 디지털 사진 규정을 따라야 합니다.",
+          "함께 있지 않은 사람을 대신해 신청할 때는 온라인으로 신청해야 하며, 그 사람의 여권 사진과 얼굴 사진이 필요합니다.",
+        ] },
+        { note: "GOV.UK: 신청자 얼굴 사진이 규정에 맞지 않으면 신청이 지연되거나 거절될 수 있습니다. 거절되면 다시 신청하고 수수료(£20)를 다시 내야 하며, 환불은 되지 않습니다." },
+        "앱 사용 방법은 [UK ETA 앱 안내](/ko/eta-aep/), 신청 절차 전체는 [UK ETA 신청 방법](/ko/sinceong-bangbeop/)에서 확인하실 수 있습니다.",
+      ] },
+      { h: "파일 형식과 크기", blocks: [
+        { table: { head: ["항목", "GOV.UK 규정"], rows: [
+          ["크기", "가로 600픽셀 이상, 세로 750픽셀 이상"],
+          ["파일 용량", "50KB 이상, 6MB 이하"],
+          ["파일 형식", "JPG 또는 JPEG"],
+          ["방향", "세로 방향. 좌우 반전·상하 반전 불가"],
+          ["색상과 화질", "컬러, 선명하고 초점이 맞을 것, 밝은 실내에서 촬영"],
+          ["보정", "소프트웨어 등으로 수정하지 않을 것(예: 필터 사용 불가)"],
+        ] } },
+        "GOV.UK는 휴대전화나 태블릿으로 찍은 사진도 사용할 수 있다고 안내합니다. 인쇄용 사진이 아니라 디지털 사진이므로, 밀리미터 단위의 사진 크기는 정해져 있지 않습니다.",
+      ] },
+      { h: "사진에 담겨야 하는 것", blocks: [
+        { ul: [
+          "머리, 어깨, 상반신",
+          "밝은 색의 단색 배경으로, 본인과 뚜렷하게 구분될 것",
+          "다른 사람이나 물건이 찍혀 있지 않을 것",
+          "얼굴이 잘 보이고, 카메라를 정면으로 바라볼 것",
+          "입을 다문 무표정, 눈을 뜨고 있어 눈이 보일 것",
+          "머리카락이 눈을 가리지 않고, 얼굴이나 뒤쪽에 그림자가 없으며, 적목 현상이 없을 것",
+          "종교적·의료적 이유가 아니면 모자 등 머리를 가리는 것을 쓰지 않을 것",
+          "어깨와 상반신이 옷으로 가려져 있을 것",
+        ] },
+        "사진은 서류가 아니라 본인을 찍은 것이어야 합니다. 다른 사진을 스캔하거나 다시 찍은 사진은 사용할 수 없고, 여권이나 신분증에 들어간 사진과 같은 사진도 사용할 수 없습니다.",
+        "GOV.UK는 다른 사람에게 사진을 찍어 달라고 하면 사진이 반려될 가능성을 줄이는 데 도움이 된다고 안내합니다.",
+      ] },
+      { h: "안경", blocks: [
+        "꼭 필요한 경우가 아니면 안경을 쓰지 않습니다. 써야 한다면 선글라스나 색이 들어간 안경은 안 되며, 안경테나 빛 반사, 그림자가 눈을 가리지 않아야 합니다.",
+      ] },
+      { h: "영유아·어린이 사진", blocks: [
+        "영유아를 포함해 어린이도 각자 ETA가 필요하므로, 얼굴 사진도 한 사람씩 따로 준비해야 합니다. 가족 신청은 [아동·가족의 UK ETA](/ko/adong-gajok/)를 참고하시기 바랍니다.",
+        { ul: [
+          "사진에는 아이 혼자만 찍혀야 합니다. 아기가 장난감을 들거나 공갈젖꼭지를 물고 있으면 안 됩니다.",
+          "6세 미만은 카메라를 정면으로 보지 않아도 되고, 무표정이 아니어도 됩니다.",
+          "1세 미만은 눈을 뜨고 있지 않아도 됩니다. 손으로 머리를 받쳐도 되지만 손이 사진에 보이면 안 됩니다.",
+          "1세 미만은 밝은 색의 단색 시트 위에 눕히고 위에서 촬영합니다.",
+        ] },
+      ] },
+    ],
+    faq: [
+      { q: "여권 사진을 영국 ETA 사진으로 써도 되나요?", a: "안 됩니다. GOV.UK는 여권이나 신분증에 들어간 사진과 같은 사진, 다른 사진을 스캔하거나 다시 찍은 사진은 사용할 수 없다고 안내합니다. 새로 찍은 사진을 사용하시기 바랍니다." },
+      { q: "휴대전화로 찍은 사진도 되나요?", a: "됩니다. GOV.UK는 휴대전화나 태블릿으로 찍은 사진도 사용할 수 있다고 안내합니다. UK ETA 앱에서는 신청 중에 휴대전화 카메라로 직접 찍습니다." },
+      { q: "배경은 꼭 흰색이어야 하나요?", a: "GOV.UK의 기준은 본인과 뚜렷하게 구분되는 밝은 색의 단색 배경입니다. 순백색이어야 한다는 규정은 없습니다." },
+      { q: "사진이 규정에 맞지 않으면 어떻게 되나요?", a: "GOV.UK에 따르면 신청이 지연되거나 거절될 수 있습니다. 거절되면 다시 신청해야 하며, 수수료는 환불되지 않습니다." },
+    ],
+    sources: [
+      { label: "GOV.UK – Apply for an ETA", url: "https://www.gov.uk/eta/apply" },
+      { label: "GOV.UK – Take a photo of your face for a visa application or permission", url: "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission" },
+    ],
+    checked: "2026-12-08",
+  },
+
+  "northern-ireland-ireland": {
+    slug: "bukaillaendeu-aillaendeu",
+    group: "eta",
+    title: "북아일랜드도 UK ETA가 필요합니다: 아일랜드 여행과 ETA 정리 | 2026",
+    description: "북아일랜드는 영국의 일부이므로 UK ETA 규정이 적용됩니다. 아일랜드는 별개의 나라로 입국 규정이 따로 있습니다. 아일랜드 거주자 면제 조건도 정리했습니다.",
+    h1: "북아일랜드·아일랜드와 UK ETA",
+    lead: "북아일랜드는 영국의 일부입니다. 영국 내무부(Home Office)는 아일랜드와 북아일랜드 사이의 육로 국경에 출입국 심사가 없더라도, 북아일랜드에 들어가는 모든 사람은 영국 이민 규정에 따라야 하며 필요한 경우 ETA를 받아야 한다고 밝히고 있습니다. 반면 아일랜드 공화국은 별개의 나라로, UK ETA가 아니라 아일랜드의 입국 규정이 적용됩니다.",
+    card: "더블린에서 벨파스트로 갈 때, 아일랜드 거주자, Common Travel Area",
+    sections: [
+      { h: "아일랜드에 가는데 UK ETA가 필요한가요?", blocks: [
+        "UK ETA는 영국(북아일랜드 포함), 저지, 건지, 맨섬으로 여행하기 위한 허가입니다. 아일랜드 공화국은 영국과 별개의 나라(EU 회원국)로, 자체 입국 규정이 있습니다. 아일랜드 입국에 UK ETA가 필요하다거나 UK ETA로 아일랜드에 입국할 수 있다고 밝힌 공식 자료는 없습니다. 아일랜드 입국 요건은 [아일랜드 이민국(Irish Immigration Service)](https://www.irishimmigration.ie/)에서 확인하시기 바랍니다.",
+        "반대로 북아일랜드(벨파스트 등)는 영국에 속하므로, 한국 여권 소지자처럼 ETA 대상 국적이라면 북아일랜드에 갈 때도 ETA 규정이 그대로 적용됩니다.",
+      ] },
+      { h: "상황별 정리", blocks: [
+        { table: { head: ["상황", "UK ETA"], rows: [
+          ["아일랜드 또는 영국 국민(이중국적 포함)", "필요 없음. 이중국적자는 ETA를 받을 수 없음"],
+          ["아일랜드에 합법적으로 거주하는 ETA 대상 국적자가 아일랜드·저지·건지·맨섬에서 영국으로 이동", "필요 없음. 단, 아일랜드 거주를 증명하는 아일랜드 서류 지참(16세 이상)"],
+          ["아일랜드 여행 후 북아일랜드나 그레이트브리튼으로 이동", "국적상 ETA가 필요하다면 필요"],
+          ["아일랜드 거주자가 Common Travel Area 밖에서 영국으로 입국(항공편 등)", "국적상 ETA가 필요하다면 필요"],
+          ["영국 비자가 필요한 국적", "ETA가 아니라 영국 비자(또는 British-Irish Visa Scheme 비자)가 필요"],
+        ] } },
+      ] },
+      { h: "국경 심사가 없어도 ETA는 필요합니다", blocks: [
+        "영국, 아일랜드, 저지, 건지, 맨섬은 공동 여행 구역(Common Travel Area, CTA)을 이루고 있습니다. GOV.UK는 아일랜드와 북아일랜드 사이의 육로 국경에서는 출입국 심사를 받는 일이 없다고 안내합니다.",
+        "이는 심사가 있느냐의 문제이지, 입국 허가가 필요하냐의 문제가 아닙니다. 영국 내무부는 ETA 팩트시트(2026년 4월)에서, 북아일랜드에 들어가는 사람을 포함해 영국에 도착하는 모든 사람은 영국 이민 규정에 따라 입국해야 하며 필요한 경우 ETA를 받아야 한다고 밝히고 있습니다.",
+        "GOV.UK의 ETA 안내 페이지에는 북아일랜드가 따로 언급되어 있지 않습니다. ETA는 영국, 저지, 건지, 맨섬으로 여행하기 위한 허가로 설명되어 있으며, 북아일랜드는 영국의 일부입니다.",
+      ] },
+      { h: "아일랜드에 거주하는 경우", blocks: [
+        "GOV.UK: 원래 ETA가 필요한 국적이라도 아일랜드에 거주하면서 아일랜드, 건지, 저지, 맨섬에서 영국으로 들어가는 경우에는 ETA가 필요하지 않습니다. 16세 이상은 다음 서류 중 하나를 지참해야 합니다.",
+        { ul: [
+          "아일랜드 운전면허증(Irish driving licence) 또는 연습면허(Irish learner permit)",
+          "Medical card 또는 GP visit card",
+          "유럽 건강보험카드(European Health Insurance Card)",
+          "아일랜드 체류허가(Irish Residence Permit) 또는 영주 증명서(Permanent Residence Certificate)",
+          "National Age Card 또는 외교관 신분증(diplomatic identity card)",
+        ] },
+        "서류는 아일랜드 정부가 발급한 원본이어야 하며, 여행 시점에 유효해야 합니다. 16세 미만은 아일랜드 거주 증명이 필요하지 않습니다.",
+        "이 면제는 CTA 안에서 이동할 때만 적용됩니다. 내무부 지침에 따르면 아일랜드에 거주하는 비자 면제 국적자라도 CTA 밖에서 영국으로 갈 때(예: 파리에서 런던으로 가는 항공편)는 ETA를 받아야 합니다.",
+        "영국 비자가 필요한 국적이라면 아일랜드에 거주하더라도 달라지지 않으며, 영국에 가기 전에 비자를 받아야 합니다. 아일랜드가 발급한 비자는 영국에서 유효하지 않습니다. 다만 British-Irish Visa Scheme(BIVS, 영국·아일랜드 비자 제도)에 따라 발급된 비자는 예외입니다.",
+      ] },
+      { h: "아일랜드 국민", blocks: [
+        "아일랜드 국민은 ETA가 필요하지 않습니다. GOV.UK는 아일랜드(또는 영국) 국적을 가진 이중국적자는 ETA를 받을 수 없으며, 아일랜드 또는 영국 여권으로 여행해야 한다고 덧붙이고 있습니다. CTA에 따라 아일랜드 국민은 영국에서, 영국 국민은 아일랜드에서 거주·취업·학업을 할 수 있습니다.",
+        "아일랜드 정부(외무부, Department of Foreign Affairs)는 아일랜드·영국 국민이 CTA 안에서 이동할 때 여권을 지참할 의무는 없지만, 항공사는 탑승 시 여권을 요구하는 경우가 많다고 안내합니다.",
+      ] },
+      { h: "영국에서 아일랜드로 이동하는 경우", blocks: [
+        "UK ETA는 영국과 왕실령(저지, 건지, 맨섬)으로 여행하기 위한 허가입니다. 아일랜드에는 별도의 출입국 규정이 있습니다. 아일랜드 외무부는 EEA 이외 국적자는 유효한 여행 서류를 소지하고, 필요한 경우 아일랜드 입국 비자나 통과 비자를 갖춰야 한다고 안내합니다. 출발 전에 [아일랜드 이민국](https://www.irishimmigration.ie/)에서 확인하시기 바랍니다.",
+      ] },
+      { h: "공식 자료에 명시되지 않은 부분", blocks: [
+        { note: "GOV.UK는 아일랜드에서 육로로 북아일랜드에 들어가는 여행자에게 어떤 확인이 이루어지는지(또는 이루어지지 않는지)는 설명하지 않습니다. 분명히 밝히고 있는 것은 ETA가 필요하다는 규정 자체는 그대로 적용된다는 점입니다. 이 페이지에 해당하지 않는 상황이라면 GOV.UK의 ETA 문의 웹채팅이나 [Check if you need a UK visa](https://www.gov.uk/check-uk-visa) 도구를 이용하시기 바랍니다." },
+        "ETA가 필요한 사람과 면제 대상은 [UK ETA는 누가 필요한가](/ko/eta-pilyo-daesang/)에서도 정리하고 있습니다.",
+      ] },
+    ],
+    faq: [
+      { q: "더블린에서 벨파스트로 차로 갈 때도 ETA가 필요한가요?", a: "ETA가 필요한 국적이고 아일랜드에 거주하지 않는다면 필요합니다. 육로 국경에 출입국 심사는 없지만, 영국 내무부는 북아일랜드에 들어가는 모든 사람이 영국 이민 규정에 따라야 하며 필요한 경우 ETA를 받아야 한다고 밝히고 있습니다." },
+      { q: "아일랜드에 살고 있습니다. UK ETA가 필요한가요?", a: "아일랜드에 합법적으로 거주하고, 아일랜드 체류허가(Irish Residence Permit)나 아일랜드 운전면허증 같은 아일랜드 정부 발급 서류 원본을 지참한다면(16세 이상), 아일랜드·저지·건지·맨섬에서 영국으로 갈 때는 필요하지 않습니다. Common Travel Area 밖에서 영국으로 갈 때는 ETA가 필요합니다." },
+      { q: "아일랜드에 가려면 UK ETA가 필요한가요?", a: "그렇게 밝힌 공식 자료는 없습니다. UK ETA는 영국, 저지, 건지, 맨섬을 위한 허가이며, 아일랜드 입국은 아일랜드 규정을 따릅니다. 아일랜드 이민국(Irish Immigration Service)에서 확인하시기 바랍니다." },
+      { q: "아일랜드 국민도 UK ETA가 필요한가요?", a: "필요하지 않습니다. 아일랜드 국적과 다른 국적을 함께 가진 경우 GOV.UK는 ETA를 받을 수 없다고 안내하므로, 유효한 아일랜드 여권으로 여행하시기 바랍니다." },
+    ],
+    sources: [
+      { label: "GOV.UK – When you do not need an ETA (아일랜드 거주자 포함)", url: "https://www.gov.uk/eta/when-not-need-eta" },
+      { label: "Home Office – ETA factsheet (2026년 4월, 북아일랜드)", url: "https://homeofficemedia.blog.gov.uk/electronic-travel-authorisation-eta-factsheet-april-2026/" },
+      { label: "GOV.UK – Travelling to the UK from Ireland, Isle of Man, Guernsey or Jersey", url: "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey" },
+      { label: "GOV.UK – ETA: Irish resident exemption (caseworker guidance)", url: "https://www.gov.uk/government/publications/electronic-travel-authorisation-irish-resident-exemption-caseworker-guidance" },
+      { label: "아일랜드 정부(외무부) – Brexit and You: Northern Ireland", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-and-you-northern-ireland/" },
+      { label: "아일랜드 정부(외무부) – Brexit: Frequently Raised Topics", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-frequently-raised-topics/" },
+      { label: "Irish Immigration Service(아일랜드 이민국)", url: "https://www.irishimmigration.ie/" },
+    ],
+    checked: "2026-12-08",
+  },
+
   "transit": {
     slug: "hwanseung-transit",
     group: "eta",

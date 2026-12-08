@@ -312,6 +312,140 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
     ],
   },
 
+  "photo-requirements": {
+    slug: "uk-eta-photo-requirements",
+    group: "eta",
+    title: "UK ETA photo requirements 2026: size, background and the GOV.UK rules",
+    description: "UK ETA photo rules from GOV.UK: colour JPG, at least 600×750 px, 50KB–6MB, plain light background, no filters. A photo that breaks them can delay your ETA.",
+    h1: "UK ETA photo requirements",
+    lead: "Every UK ETA application needs a digital photo of the applicant's face. GOV.UK says it must follow the rules for digital photos of faces: in colour, in focus, at least 600 × 750 pixels, 50KB to 6MB, a JPG, against a plain light-coloured background. If the photo does not meet the rules, the application may be delayed or rejected.",
+    card: "Size, file format, background, glasses and children: the official photo rules",
+    sections: [
+      { h: "Which photos the application asks for", blocks: [
+        "GOV.UK lists two photos: a photo of the passport you will travel with, and a photo of the face of the person applying. This page is about the face photo.",
+        { ul: [
+          "In the UK ETA app you use your phone's camera to scan your passport and take the photo of your face.",
+          "Online you upload a photo of your face. You must follow the GOV.UK rules for digital photos of faces.",
+          "If you apply for someone who is not with you, you must apply online, with a photo of their passport and a photo of their face.",
+        ] },
+        { note: "GOV.UK: if the photo of the face of the person applying does not meet the rules, the application may be delayed or rejected. A rejected application means applying again and paying the fee again — refunds are not given." },
+      ] },
+      { h: "File format and size", blocks: [
+        { table: { head: ["Requirement", "GOV.UK rule"], rows: [
+          ["Size", "At least 600 pixels wide and 750 pixels tall"],
+          ["File size", "At least 50KB and no more than 6MB"],
+          ["File type", "JPG or JPEG"],
+          ["Orientation", "Vertical (portrait); not mirrored or flipped"],
+          ["Colour and quality", "In colour, clear and in focus, taken in a well-lit room"],
+          ["Editing", "Not altered by software or other means, for example no filter"],
+        ] } },
+        "GOV.UK says the photo can be taken with a phone or tablet. It does not give a size in millimetres, because this is a digital photo, not a printed one.",
+      ] },
+      { h: "What the photo must show", blocks: [
+        { ul: [
+          "Your head, shoulders and upper body",
+          "A plain light-coloured background, in clear contrast with you",
+          "No other people or objects",
+          "Your face clearly visible, looking straight at the camera",
+          "A plain expression with your mouth closed, and your eyes open and visible",
+          "No hair in front of your eyes, no shadows on your face or behind you, and no red eye",
+          "No head covering, unless it is for religious or medical reasons",
+          "Shoulders and upper body clothed",
+        ] },
+        "The photo must be of you, not of a document: it must not be a scan or photo of another photo, and it must not be the same photo as the one in your passport or identity card.",
+        "GOV.UK advises asking another person to take the photo, as this helps reduce the chance of the photo being rejected.",
+      ] },
+      { h: "Glasses", blocks: [
+        "Do not wear glasses unless you have to. If you have to, they cannot be sunglasses or tinted glasses, and your eyes must not be covered by the frames or by glare, reflection or shadow.",
+      ] },
+      { h: "Photos of babies and children", blocks: [
+        "Every child, including babies, needs their own ETA, so each child also needs their own face photo.",
+        { ul: [
+          "The child must be alone in the picture. Babies must not hold toys or use dummies.",
+          "Children under 6 do not have to look directly at the camera or have a plain expression.",
+          "Children under one do not have to have their eyes open. You can support their head with your hand, but your hand must not be visible.",
+          "For a child under one, lay them on a plain light-coloured sheet and take the photo from above.",
+        ] },
+      ] },
+    ],
+    faq: [
+      { q: "Can I use my passport photo for the UK ETA?", a: "No. GOV.UK says the face photo must not be the same photo of you that is in your passport or identity card, and must not be a scan or photo of another photo. Take a new photo." },
+      { q: "Can I take the ETA photo with my phone?", a: "Yes. GOV.UK says the photo can be taken with a phone or tablet. In the UK ETA app, you take it with the phone camera during the application." },
+      { q: "Does the background have to be white?", a: "GOV.UK asks for a plain light-coloured background in clear contrast with you. It does not require pure white." },
+      { q: "What happens if my photo is not accepted?", a: "GOV.UK says the application may be delayed or rejected. If it is rejected you need to apply again, and the fee is not refunded." },
+    ],
+    sources: [
+      { label: "GOV.UK – Apply for an ETA", url: "https://www.gov.uk/eta/apply" },
+      { label: "GOV.UK – Take a photo of your face for a visa application or permission", url: "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission" },
+    ],
+    checked: "2026-12-08",
+  },
+
+  "northern-ireland-ireland": {
+    slug: "northern-ireland-ireland-eta",
+    group: "eta",
+    title: "UK ETA for Northern Ireland and travel from Ireland: who needs one (2026)",
+    description: "Northern Ireland is part of the UK, so UK ETA rules apply there. Irish citizens need no ETA; Ireland residents travelling from Ireland are exempt with proof.",
+    h1: "Northern Ireland, Ireland and the UK ETA",
+    lead: "Northern Ireland is part of the UK. The Home Office says everyone entering Northern Ireland must follow the UK's Immigration Rules, including getting an ETA if they need one, even though there are no immigration controls on the Ireland–Northern Ireland land border. Irish citizens do not need an ETA, and people who live in Ireland can be exempt when travelling from Ireland.",
+    card: "Driving from Dublin to Belfast, living in Ireland, and the Common Travel Area",
+    sections: [
+      { h: "The short answer", blocks: [
+        { table: { head: ["Your situation", "UK ETA?"], rows: [
+          ["Irish or British citizen (including dual citizens)", "No ETA — dual citizens cannot get one"],
+          ["Lawfully resident in Ireland, from an ETA nationality, travelling to the UK from Ireland, Jersey, Guernsey or the Isle of Man", "No ETA, but carry an Irish document that proves you live in Ireland (age 16+)"],
+          ["Visiting Ireland on holiday, then going on to Northern Ireland or Great Britain", "ETA needed if your nationality needs one"],
+          ["Resident in Ireland, flying to the UK from outside the Common Travel Area", "ETA needed if your nationality needs one"],
+          ["Nationality that needs a UK visa", "A UK visa (or a British-Irish Visa Scheme visa), not an ETA"],
+        ] } },
+      ] },
+      { h: "No border checks does not mean no ETA", blocks: [
+        "The UK, Ireland, Jersey, Guernsey and the Isle of Man form the Common Travel Area (CTA). GOV.UK says you will never go through immigration control at the land border between Ireland and Northern Ireland.",
+        "That is a fact about checks, not about permission. In its ETA factsheet (April 2026) the Home Office says that everyone arriving in the UK, including those entering Northern Ireland, must still enter in line with the UK's Immigration Rules, including getting an ETA if they need one.",
+        "The ETA pages on GOV.UK do not name Northern Ireland separately. They describe the ETA as permission to travel to the UK, Jersey, Guernsey or the Isle of Man — and Northern Ireland is part of the UK.",
+      ] },
+      { h: "If you live in Ireland", blocks: [
+        "GOV.UK: you do not need an ETA if you are from a country that would normally need one and you enter the UK from Ireland, Guernsey, Jersey or the Isle of Man. If you are aged 16 or over, bring one of these documents:",
+        { ul: [
+          "Irish driving licence or Irish learner permit",
+          "Medical card or GP visit card",
+          "European Health Insurance Card",
+          "Irish Residence Permit or Permanent Residence Certificate",
+          "National Age Card or diplomatic identity card",
+        ] },
+        "The document must be an original issued by the Irish government and valid when you travel. Children under 16 do not need proof that they live in Ireland.",
+        "The exemption applies only to travel from within the CTA. Home Office guidance says that non-visa nationals who live in Ireland must get an ETA to travel to the UK from outside the CTA — for example, on a flight from Paris to London.",
+        "If your nationality needs a UK visa, living in Ireland does not change that: you need a visa before travelling to the UK. Visas issued by Ireland are not valid for the UK, except visas under the British-Irish Visa Scheme (BIVS).",
+      ] },
+      { h: "Irish citizens", blocks: [
+        "Irish citizens do not need an ETA. GOV.UK adds that a dual citizen with Irish (or British) citizenship cannot get an ETA and travels on the Irish or British passport. Under the CTA, Irish citizens can live, work and study in the UK, and British citizens in Ireland.",
+        "The Irish government (Department of Foreign Affairs) says Irish and British citizens do not have to carry a passport when travelling within the CTA, but airlines often require one to board.",
+      ] },
+      { h: "Going on to Ireland from the UK", blocks: [
+        "The UK ETA is permission to travel to the UK and the Crown Dependencies. Ireland has its own immigration rules. The Irish Department of Foreign Affairs says non-EEA nationals should hold a valid travel document and, if required, an Irish entry visa or transit visa. Check the Irish Immigration Service before you travel.",
+      ] },
+      { h: "Where the official sources are not explicit", blocks: [
+        { note: "GOV.UK does not describe what checks, if any, are made on visitors crossing from Ireland into Northern Ireland by road. What it does say is that the ETA requirement still applies. If your situation is not covered here, use the GOV.UK webchat for ETA questions or the tool at [Check if you need a UK visa](https://www.gov.uk/check-uk-visa)." },
+      ] },
+    ],
+    faq: [
+      { q: "Do I need an ETA to drive from Dublin to Belfast?", a: "If your nationality needs an ETA and you do not live in Ireland, yes. There are no immigration controls at the land border, but the Home Office says everyone entering Northern Ireland must follow the UK's Immigration Rules, including getting an ETA if they need one." },
+      { q: "I live in Ireland. Do I need a UK ETA?", a: "Not when you travel to the UK from Ireland, Jersey, Guernsey or the Isle of Man, if you are lawfully resident in Ireland and carry an original Irish document such as an Irish Residence Permit or Irish driving licence (16 and over). You do need an ETA when you travel to the UK from outside the Common Travel Area." },
+      { q: "Do Irish citizens need a UK ETA?", a: "No. Irish citizens do not need an ETA. If you are Irish and also hold another nationality, GOV.UK says you cannot get an ETA: travel with your valid Irish passport." },
+      { q: "Does a UK ETA let me enter Ireland?", a: "No official source says so. The ETA covers the UK, Jersey, Guernsey and the Isle of Man; entry to Ireland follows Irish rules. Check the Irish Immigration Service." },
+    ],
+    sources: [
+      { label: "GOV.UK – When you do not need an ETA (incl. if you live in Ireland)", url: "https://www.gov.uk/eta/when-not-need-eta" },
+      { label: "Home Office – ETA factsheet, April 2026 (Northern Ireland)", url: "https://homeofficemedia.blog.gov.uk/electronic-travel-authorisation-eta-factsheet-april-2026/" },
+      { label: "GOV.UK – Travelling to the UK from Ireland, Isle of Man, Guernsey or Jersey", url: "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey" },
+      { label: "GOV.UK – ETA: Irish resident exemption (caseworker guidance)", url: "https://www.gov.uk/government/publications/electronic-travel-authorisation-irish-resident-exemption-caseworker-guidance" },
+      { label: "Government of Ireland (DFA) – Brexit and You: Northern Ireland", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-and-you-northern-ireland/" },
+      { label: "Government of Ireland (DFA) – Brexit: Frequently Raised Topics", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-frequently-raised-topics/" },
+      { label: "Irish Immigration Service", url: "https://www.irishimmigration.ie/" },
+    ],
+    checked: "2026-12-08",
+  },
+
   "transit": {
     slug: "transit-through-the-uk",
     group: "eta",

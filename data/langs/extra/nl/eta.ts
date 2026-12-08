@@ -376,6 +376,144 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
     ],
   },
 
+  "photo-requirements": {
+    slug: "eta-foto-eisen",
+    group: "eta",
+    title: "ETA-foto voor het VK: de officiële eisen van GOV.UK (2026)",
+    description: "Eisen voor de ETA-foto volgens GOV.UK: in kleur, JPG, minimaal 600×750 px, 50 KB tot 6 MB, effen lichte achtergrond, geen filters. Anders kan uw ETA vertragen.",
+    h1: "Eisen voor de foto bij de UK ETA",
+    lead: "Bij elke aanvraag voor een UK ETA hoort een digitale foto van het gezicht van de aanvrager. GOV.UK eist dat die voldoet aan de regels voor digitale gezichtsfoto's: in kleur, scherp, minimaal 600 × 750 pixels, tussen 50 KB en 6 MB, een JPG-bestand en een effen, lichtgekleurde achtergrond. Voldoet de foto niet, dan kan de aanvraag vertraging oplopen of worden afgewezen.",
+    card: "Formaat, bestandstype, achtergrond, bril en kinderen: de officiële fotoregels",
+    sections: [
+      { h: "Welke foto's de aanvraag vraagt", blocks: [
+        "GOV.UK noemt twee foto's: een foto van het paspoort waarmee u reist en een foto van het gezicht van de aanvrager. Deze pagina gaat over de gezichtsfoto.",
+        { ul: [
+          "In de [UK ETA-app](/nl/uk-eta-app/) scant u met de camera van uw telefoon uw paspoort en maakt u de foto van uw gezicht.",
+          "Bij een online aanvraag uploadt u een foto van uw gezicht. Die moet voldoen aan de regels van GOV.UK voor digitale gezichtsfoto's.",
+          "Vraagt u een ETA aan voor iemand die niet bij u is, dan moet dat online, met een foto van diens paspoort en een foto van diens gezicht.",
+        ] },
+        { note: "Volgens GOV.UK kan de aanvraag vertraging oplopen of worden afgewezen als de gezichtsfoto niet aan de regels voldoet. Na een afwijzing moet u opnieuw aanvragen en opnieuw betalen: de kosten worden niet terugbetaald." },
+      ] },
+      { h: "Bestandsformaat en grootte", blocks: [
+        { table: { head: ["Eis", "Regel van GOV.UK"], rows: [
+          ["Afmetingen", "Minimaal 600 pixels breed en 750 pixels hoog"],
+          ["Bestandsgrootte", "Minimaal 50 KB en maximaal 6 MB"],
+          ["Bestandstype", "JPG of JPEG"],
+          ["Oriëntatie", "Staand (verticaal); niet gespiegeld of omgedraaid"],
+          ["Kleur en kwaliteit", "In kleur, helder en scherp, genomen in een goed verlichte ruimte"],
+          ["Bewerking", "Niet bewerkt met software of op een andere manier (bijvoorbeeld geen filter)"],
+        ] } },
+        "Volgens GOV.UK mag de foto met een telefoon of tablet worden gemaakt. Er wordt geen formaat in millimeters genoemd, omdat het om een digitale foto gaat en niet om een afgedrukte pasfoto.",
+      ] },
+      { h: "Wat er op de foto moet staan", blocks: [
+        { ul: [
+          "Uw hoofd, schouders en bovenlichaam",
+          "Een effen, lichtgekleurde achtergrond die duidelijk contrasteert met u",
+          "Geen andere personen of voorwerpen",
+          "Uw gezicht goed zichtbaar, recht in de camera kijkend",
+          "Een neutrale gezichtsuitdrukking met gesloten mond, en de ogen open en zichtbaar",
+          "Geen haar voor de ogen, geen schaduwen op het gezicht of achter u en geen rode ogen",
+          "Geen hoofdbedekking, tenzij om religieuze of medische redenen",
+          "Schouders en bovenlichaam gekleed",
+        ] },
+        "De foto moet van u zijn, niet van een document: het mag geen scan of foto van een andere foto zijn, en niet dezelfde foto als in uw paspoort of identiteitskaart.",
+        "GOV.UK raadt aan iemand anders de foto te laten maken; dat verkleint de kans dat de foto wordt afgekeurd.",
+      ] },
+      { h: "Bril", blocks: [
+        "Draag geen bril, tenzij het niet anders kan. Moet u er een dragen, dan geen zonnebril of getinte glazen, en uw ogen mogen niet worden bedekt door het montuur of door schittering, reflectie of schaduw.",
+      ] },
+      { h: "Foto's van baby's en kinderen", blocks: [
+        "Ieder kind, ook een baby, heeft een eigen ETA nodig en dus ook een eigen gezichtsfoto. Zie ook [UK ETA voor kinderen en gezinnen](/nl/eta-voor-kinderen-en-gezin/).",
+        { ul: [
+          "Het kind moet alleen op de foto staan. Baby's mogen geen speelgoed vasthouden en geen speen gebruiken.",
+          "Kinderen onder de 6 jaar hoeven niet recht in de camera te kijken of een neutrale uitdrukking te hebben.",
+          "Kinderen onder de één jaar hoeven hun ogen niet open te hebben. U mag het hoofd met uw hand ondersteunen, maar uw hand mag niet zichtbaar zijn.",
+          "Leg een baby onder de één jaar op een effen, lichtgekleurd laken en maak de foto van bovenaf.",
+        ] },
+      ] },
+    ],
+    faq: [
+      { q: "Mag ik mijn pasfoto gebruiken voor de UK ETA?", a: "Nee. Volgens GOV.UK mag de gezichtsfoto niet dezelfde foto zijn als die in uw paspoort of identiteitskaart, en geen scan of foto van een andere foto. Maak een nieuwe foto." },
+      { q: "Kan ik de ETA-foto met mijn telefoon maken?", a: "Ja. Volgens GOV.UK mag de foto met een telefoon of tablet worden gemaakt. In de UK ETA-app maakt u de foto tijdens de aanvraag met de camera van uw telefoon." },
+      { q: "Moet de achtergrond wit zijn?", a: "GOV.UK vraagt om een effen, lichtgekleurde achtergrond die duidelijk contrasteert met u. Zuiver wit is niet verplicht." },
+      { q: "Wat gebeurt er als mijn foto niet wordt geaccepteerd?", a: "Volgens GOV.UK kan de aanvraag vertraging oplopen of worden afgewezen. Na een afwijzing moet u opnieuw aanvragen, en de kosten worden niet terugbetaald." },
+    ],
+    sources: [
+      { label: "GOV.UK – Apply for an ETA", url: "https://www.gov.uk/eta/apply" },
+      { label: "GOV.UK – Take a photo of your face for a visa application or permission (fotoregels)", url: "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission" },
+    ],
+    checked: "2026-12-08",
+  },
+
+  "northern-ireland-ireland": {
+    slug: "noord-ierland-en-ierland-eta",
+    group: "eta",
+    title: "UK ETA voor Noord-Ierland en reizen vanuit Ierland: wie heeft hem nodig? (2026)",
+    description: "Noord-Ierland hoort bij het VK, dus daar gelden de UK ETA-regels; voor de Republiek Ierland niet. Wie vanuit Ierland wel of geen ETA nodig heeft.",
+    h1: "Noord-Ierland, Ierland en de UK ETA",
+    lead: "De UK ETA is een reistoestemming voor het Verenigd Koninkrijk (inclusief Noord-Ierland), Jersey, Guernsey en het eiland Man. Voor de Republiek Ierland geldt hij niet: dat is een ander land, lid van de EU, met eigen inreisregels. Noord-Ierland hoort wel bij het VK. Op de landgrens met Ierland zijn geen immigratiecontroles, maar volgens het Home Office moet iedereen die Noord-Ierland binnenkomt een ETA hebben als zijn nationaliteit dat vereist.",
+    card: "Van Dublin naar Belfast, wonen in Ierland en de Common Travel Area",
+    sections: [
+      { h: "Heb ik de UK ETA nodig voor Ierland?", blocks: [
+        "Niet vanwege de UK ETA. Geen enkele officiële bron zegt dat de UK ETA nodig of geldig is om de Republiek Ierland binnen te komen. Voor inreizen in Ierland gelden de Ierse regels: raadpleeg de [Irish Immigration Service](https://www.irishimmigration.ie/) (de Ierse immigratiedienst).",
+        "Noord-Ierland (bijvoorbeeld Belfast) is een ander verhaal: het hoort bij het VK, dus daar gelden de regels van de UK ETA. Als Nederlander of Belg, en dus EU-burger, heeft u voor Noord-Ierland een ETA nodig, tenzij een van de uitzonderingen op deze pagina voor u geldt.",
+      ] },
+      { h: "Het korte antwoord", blocks: [
+        { table: { head: ["Uw situatie", "UK ETA?"], rows: [
+          ["Iers of Brits staatsburger (ook met dubbele nationaliteit)", "Geen ETA nodig; met dubbele nationaliteit kunt u er geen krijgen"],
+          ["Legaal woonachtig in Ierland, met een nationaliteit die een ETA nodig heeft, op reis naar het VK vanuit Ierland, Jersey, Guernsey of het eiland Man", "Geen ETA nodig, maar neem een Iers document mee waaruit blijkt dat u in Ierland woont (vanaf 16 jaar)"],
+          ["Op vakantie in Ierland en daarna door naar Noord-Ierland of Groot-Brittannië", "ETA nodig als uw nationaliteit die vereist"],
+          ["Woonachtig in Ierland en vliegend naar het VK van buiten de Common Travel Area", "ETA nodig als uw nationaliteit die vereist"],
+          ["Nationaliteit die een visum voor het VK nodig heeft", "Een Brits visum (of een visum onder het British-Irish Visa Scheme), geen ETA"],
+        ] } },
+      ] },
+      { h: "Geen grenscontrole betekent niet: geen ETA", blocks: [
+        "Het VK, Ierland, Jersey, Guernsey en het eiland Man vormen samen de Common Travel Area (CTA, gemeenschappelijke reiszone). Volgens GOV.UK komt u op de landgrens tussen Ierland en Noord-Ierland nooit langs een immigratiecontrole.",
+        "Dat gaat over controles, niet over toestemming. In zijn ETA-factsheet (april 2026) schrijft het Home Office dat iedereen die in het VK aankomt, ook wie Noord-Ierland binnenkomt, zich moet houden aan de Britse immigratieregels, inclusief het hebben van een ETA als die nodig is.",
+        "De ETA-pagina's op GOV.UK noemen Noord-Ierland niet apart. Ze beschrijven de ETA als toestemming om naar het VK, Jersey, Guernsey of het eiland Man te reizen, en Noord-Ierland hoort bij het VK.",
+      ] },
+      { h: "Als u in Ierland woont", blocks: [
+        "Volgens GOV.UK heeft u geen ETA nodig als u uit een land komt waarvoor normaal een ETA nodig is en u het VK binnenkomt vanuit Ierland, Guernsey, Jersey of het eiland Man. Bent u 16 jaar of ouder, neem dan een van deze documenten mee:",
+        { ul: [
+          "Iers rijbewijs of Iers leerrijbewijs (Irish learner permit)",
+          "Medical card of GP visit card",
+          "Europese ziekteverzekeringskaart (EHIC)",
+          "Irish Residence Permit (Ierse verblijfsvergunning) of Permanent Residence Certificate",
+          "National Age Card of diplomatieke identiteitskaart",
+        ] },
+        "Het document moet een origineel zijn dat door de Ierse overheid is afgegeven en op het moment van reizen geldig is. Kinderen onder de 16 hoeven niet aan te tonen dat ze in Ierland wonen.",
+        "De uitzondering geldt alleen voor reizen binnen de CTA. Volgens richtlijnen van het Home Office moeten mensen uit visumvrije landen die in Ierland wonen wel een ETA hebben als ze van buiten de CTA naar het VK reizen, bijvoorbeeld met een vlucht van Amsterdam of Brussel naar Londen.",
+        "Heeft u met uw nationaliteit een visum voor het VK nodig, dan verandert wonen in Ierland daar niets aan: u heeft een visum nodig voordat u naar het VK reist. Door Ierland afgegeven visa zijn niet geldig voor het VK, met uitzondering van visa onder het British-Irish Visa Scheme (BIVS).",
+      ] },
+      { h: "Ierse staatsburgers", blocks: [
+        "Ierse staatsburgers hebben geen ETA nodig. GOV.UK voegt toe dat iemand met een dubbele nationaliteit waarvan één de Ierse (of Britse) is, geen ETA kan krijgen en reist met het Ierse of Britse paspoort. Dankzij de CTA kunnen Ierse burgers in het VK wonen, werken en studeren, en Britse burgers in Ierland.",
+        "De Ierse overheid (Department of Foreign Affairs) geeft aan dat Ierse en Britse burgers binnen de CTA geen paspoort hoeven mee te nemen, maar dat luchtvaartmaatschappijen dat vaak wel eisen om aan boord te mogen.",
+      ] },
+      { h: "Vanuit het VK door naar Ierland", blocks: [
+        "De UK ETA is toestemming om naar het VK en de Crown Dependencies (Britse kroonbezittingen) te reizen. Ierland heeft eigen immigratieregels. Het Ierse Department of Foreign Affairs geeft aan dat onderdanen van buiten de EER een geldig reisdocument moeten hebben en, als dat vereist is, een Iers inreis- of transitvisum. Raadpleeg vóór vertrek de Irish Immigration Service.",
+      ] },
+      { h: "Waar de officiële bronnen niet duidelijk zijn", blocks: [
+        { note: "GOV.UK beschrijft niet welke controles, als die er al zijn, plaatsvinden bij bezoekers die over de weg van Ierland naar Noord-Ierland reizen. Wel staat vast dat de ETA-plicht blijft gelden. Staat uw situatie hier niet bij, gebruik dan de webchat van GOV.UK voor vragen over de ETA of de tool [Check if you need a UK visa](https://www.gov.uk/check-uk-visa)." },
+      ] },
+    ],
+    faq: [
+      { q: "Heb ik een ETA nodig om van Dublin naar Belfast te rijden?", a: "Ja, als uw nationaliteit een ETA vereist en u niet in Ierland woont; dat geldt voor Nederlanders en Belgen. Op de landgrens zijn geen immigratiecontroles, maar volgens het Home Office moet iedereen die Noord-Ierland binnenkomt zich aan de Britse immigratieregels houden, inclusief een ETA als die nodig is." },
+      { q: "Ik woon in Ierland. Heb ik een UK ETA nodig?", a: "Niet als u vanuit Ierland, Jersey, Guernsey of het eiland Man naar het VK reist, legaal in Ierland woont en een origineel Iers document bij u heeft, zoals een Irish Residence Permit of een Iers rijbewijs (vanaf 16 jaar). Reist u van buiten de Common Travel Area naar het VK, dan heeft u wel een ETA nodig." },
+      { q: "Hebben Ierse staatsburgers een UK ETA nodig?", a: "Nee. Ierse staatsburgers hebben geen ETA nodig. Heeft u naast de Ierse ook een andere nationaliteit, dan kunt u volgens GOV.UK geen ETA krijgen: reis met uw geldige Ierse paspoort." },
+      { q: "Kan ik met een UK ETA Ierland in?", a: "Geen officiële bron zegt dat. De ETA geldt voor het VK, Jersey, Guernsey en het eiland Man; voor inreizen in Ierland gelden de Ierse regels. Raadpleeg de Irish Immigration Service." },
+    ],
+    sources: [
+      { label: "GOV.UK – When you do not need an ETA (incl. wonen in Ierland)", url: "https://www.gov.uk/eta/when-not-need-eta" },
+      { label: "Home Office – ETA factsheet, april 2026 (Noord-Ierland)", url: "https://homeofficemedia.blog.gov.uk/electronic-travel-authorisation-eta-factsheet-april-2026/" },
+      { label: "GOV.UK – Travelling to the UK from Ireland, Isle of Man, Guernsey or Jersey", url: "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey" },
+      { label: "GOV.UK – ETA: Irish resident exemption (richtlijn voor behandelaars)", url: "https://www.gov.uk/government/publications/electronic-travel-authorisation-irish-resident-exemption-caseworker-guidance" },
+      { label: "Ierse overheid (DFA) – Brexit and You: Northern Ireland", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-and-you-northern-ireland/" },
+      { label: "Ierse overheid (DFA) – Brexit: Frequently Raised Topics", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-frequently-raised-topics/" },
+      { label: "Irish Immigration Service", url: "https://www.irishimmigration.ie/" },
+    ],
+    checked: "2026-12-08",
+  },
+
   "transit": {
     slug: "transit-via-vk",
     group: "eta",

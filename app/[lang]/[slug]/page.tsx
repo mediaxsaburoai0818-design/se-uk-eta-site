@@ -90,6 +90,15 @@ export default async function LangPage({ params }: { params: Promise<{ lang: str
           </section>
         ))}
 
+        {/* 申請・必要書類ページから写真の条件ページへ（2026-12-08・新テーマ photo-requirements） */}
+        {(key === "application" || key === "required-documents") && c.extra?.["photo-requirements"] && (
+          <p className="text-stone-700 leading-relaxed mb-3">
+            <Link href={`/${lang}/${c.extra["photo-requirements"].slug}/`} className="underline text-[#022444] font-semibold">
+              {c.extra["photo-requirements"].h1} →
+            </Link>
+          </p>
+        )}
+
         <div className="mt-10">
           <a href={page.officialLink?.href ?? "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"}
              target="_blank" rel="noopener noreferrer" className="btn">

@@ -65,6 +65,9 @@ export const TOPIC_ROOT = {
   "eta-refused": "/eta-info/eta-avslag/",
   "common-mistakes": "/eta-info/vanliga-fel/",
   "official-gov-uk": "/eta-info/official-gov-uk/",
+  // 2026-12-08 追加（okina「拡張どんどん進めて」）。旧方式8言語は共通パス、新方式は言語別スラッグ（inject-hreflang.py の BRIDGE で1組）
+  "photo-requirements": "/eta-info/photo-requirements/",
+  "northern-ireland-ireland": "/eta-info/northern-ireland-ireland/",
   "mobile-app": "/eta-info/mobile-app/",
   "transit": "/eta-info/transit/",
   "eta-news": "/news/",

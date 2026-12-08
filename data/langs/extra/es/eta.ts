@@ -378,6 +378,145 @@ const pages: Partial<Record<TopicKey, ExtraPage>> = {
     ],
   },
 
+  "photo-requirements": {
+    slug: "requisitos-foto-eta",
+    group: "eta",
+    title: "Foto para la ETA UK: requisitos oficiales de GOV.UK (2026)",
+    description: "Foto para la ETA UK según GOV.UK: en color, JPG, mínimo 600×750 px, de 50 KB a 6 MB, fondo liso de color claro y sin filtros. Si no cumple, puede retrasarse.",
+    h1: "Foto para la ETA UK: requisitos",
+    lead: "Toda solicitud de ETA para el Reino Unido necesita una foto digital del rostro de la persona solicitante. GOV.UK exige que cumpla sus normas para fotos digitales: en color, nítida, de al menos 600 × 750 píxeles, entre 50 KB y 6 MB, en formato JPG y con un fondo liso de color claro. Si la foto no cumple las normas, la solicitud puede retrasarse o ser denegada.",
+    card: "Tamaño, formato, fondo, gafas y niños: las normas oficiales de la foto",
+    sections: [
+      { h: "Qué fotos se piden en la solicitud", blocks: [
+        "GOV.UK pide dos fotos: una del pasaporte con el que vas a viajar y otra del rostro de la persona que solicita la ETA. Esta página trata de la foto del rostro.",
+        { ul: [
+          "En la [app oficial UK ETA](/es/app-oficial-uk-eta/) usas la cámara del móvil para escanear el pasaporte y hacerte la foto del rostro.",
+          "Si la solicitas por internet, subes una foto de tu rostro. Debe cumplir las normas de GOV.UK para fotos digitales del rostro.",
+          "Si la pides para otra persona que no está contigo, tienes que hacerlo por internet, con una foto de su pasaporte y una foto de su rostro.",
+        ] },
+        { note: "Según GOV.UK, si la foto del rostro no cumple las normas, la solicitud puede retrasarse o ser denegada. Si te la deniegan, tendrás que volver a solicitarla y pagar de nuevo: la tasa no se reembolsa." },
+      ] },
+      { h: "Formato y tamaño del archivo", blocks: [
+        { table: { head: ["Requisito", "Norma de GOV.UK"], rows: [
+          ["Dimensiones", "Al menos 600 píxeles de ancho y 750 píxeles de alto"],
+          ["Peso del archivo", "Al menos 50 KB y no más de 6 MB"],
+          ["Formato", "JPG o JPEG"],
+          ["Orientación", "Vertical; sin efecto espejo ni volteada"],
+          ["Color y calidad", "En color, nítida y enfocada, hecha en una habitación bien iluminada"],
+          ["Retoques", "Sin modificar con programas ni por otros medios (por ejemplo, sin filtros)"],
+        ] } },
+        "GOV.UK indica que la foto se puede hacer con un móvil o una tableta. No da medidas en milímetros, porque es una foto digital, no impresa.",
+      ] },
+      { h: "Qué debe mostrar la foto", blocks: [
+        { ul: [
+          "La cabeza, los hombros y la parte superior del cuerpo",
+          "Un fondo liso de color claro que contraste claramente contigo",
+          "Ninguna otra persona ni objeto",
+          "La cara bien visible, mirando de frente a la cámara",
+          "Expresión neutra con la boca cerrada, y los ojos abiertos y visibles",
+          "Sin pelo delante de los ojos, sin sombras en la cara ni detrás de ti y sin ojos rojos",
+          "Sin nada que cubra la cabeza, salvo por motivos religiosos o médicos",
+          "Hombros y torso cubiertos con ropa",
+        ] },
+        "La foto tiene que ser de ti, no de un documento: no puede ser un escaneo ni una foto de otra foto, ni la misma foto que aparece en tu pasaporte o DNI.",
+        "GOV.UK recomienda que otra persona te haga la foto, porque así se reduce la probabilidad de que sea rechazada.",
+      ] },
+      { h: "Gafas", blocks: [
+        "No lleves gafas salvo que las necesites. Si tienes que llevarlas, no pueden ser de sol ni tintadas, y los ojos no pueden quedar tapados por la montura ni por brillos, reflejos o sombras.",
+      ] },
+      { h: "Fotos de bebés y niños", blocks: [
+        "Cada niño, incluidos los bebés, necesita su propia ETA y, por tanto, su propia foto del rostro. Más información en [UK ETA para niños y familias](/es/eta-para-ninos-y-familias/).",
+        { ul: [
+          "El niño debe aparecer solo en la foto. Los bebés no pueden tener juguetes ni chupete.",
+          "Los menores de 6 años no tienen que mirar directamente a la cámara ni poner expresión neutra.",
+          "Los menores de un año no tienen que tener los ojos abiertos. Puedes sujetarle la cabeza con la mano, pero la mano no puede verse.",
+          "A un bebé de menos de un año, acuéstalo sobre una sábana lisa de color claro y hazle la foto desde arriba.",
+        ] },
+      ] },
+    ],
+    faq: [
+      { q: "¿Puedo usar la foto de mi pasaporte para la ETA UK?", a: "No. GOV.UK indica que la foto del rostro no puede ser la misma que aparece en tu pasaporte o documento de identidad, ni un escaneo o una foto de otra foto. Hazte una foto nueva." },
+      { q: "¿Puedo hacer la foto de la ETA con el móvil?", a: "Sí. GOV.UK indica que la foto se puede hacer con un móvil o una tableta. En la app UK ETA la haces con la cámara del teléfono durante la solicitud." },
+      { q: "¿El fondo tiene que ser blanco?", a: "GOV.UK pide un fondo liso de color claro que contraste claramente contigo. No exige que sea blanco puro." },
+      { q: "¿Qué pasa si la foto no es válida?", a: "Según GOV.UK, la solicitud puede retrasarse o ser denegada. Si se deniega, tienes que volver a solicitarla, y la tasa no se reembolsa." },
+    ],
+    sources: [
+      { label: "GOV.UK – Apply for an ETA", url: "https://www.gov.uk/eta/apply" },
+      { label: "GOV.UK – Take a photo of your face for a visa application or permission (normas de la foto)", url: "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission" },
+    ],
+    checked: "2026-12-08",
+  },
+
+  "northern-ireland-ireland": {
+    slug: "irlanda-del-norte-eta",
+    group: "eta",
+    title: "ETA UK, Irlanda del Norte e Irlanda: ¿quién la necesita? (2026)",
+    description: "La ETA UK sirve para el Reino Unido, incluida Irlanda del Norte, pero no para la República de Irlanda. Quién la necesita al viajar desde Irlanda y quién no.",
+    h1: "Irlanda del Norte, Irlanda y la ETA UK",
+    lead: "La ETA UK es una autorización para viajar al Reino Unido (que incluye Irlanda del Norte), Jersey, Guernsey y la Isla de Man. No sirve para la República de Irlanda, que es otro país, miembro de la UE, con sus propias normas de entrada. Irlanda del Norte sí forma parte del Reino Unido: aunque en la frontera terrestre con Irlanda no hay controles de inmigración, el Home Office indica que quien entra en Irlanda del Norte debe tener la ETA si su nacionalidad la requiere.",
+    card: "De Dublín a Belfast, residentes en Irlanda y la Common Travel Area",
+    sections: [
+      { h: "¿Necesito la ETA UK para viajar a Irlanda?", blocks: [
+        "No por la ETA UK. Ninguna fuente oficial dice que la ETA UK sea necesaria ni válida para entrar en la República de Irlanda. La entrada en Irlanda se rige por las normas irlandesas: consulta el [Irish Immigration Service](https://www.irishimmigration.ie/) (servicio de inmigración de Irlanda).",
+        "Irlanda del Norte (Belfast, por ejemplo) es otra cosa: forma parte del Reino Unido, así que allí se aplican las normas de la ETA UK. Como ciudadano español, es decir, de la UE, necesitas la ETA para ir a Irlanda del Norte salvo que se aplique alguna de las excepciones de esta página.",
+        CHECK_VISA,
+      ] },
+      { h: "Respuesta rápida", blocks: [
+        { table: { head: ["Tu situación", "¿ETA UK?"], rows: [
+          ["Ciudadano irlandés o británico (también con doble nacionalidad)", "No necesitas ETA; con doble nacionalidad no se puede obtener"],
+          ["Residente legal en Irlanda, de una nacionalidad que necesita ETA, que viaja al Reino Unido desde Irlanda, Jersey, Guernsey o la Isla de Man", "No necesitas ETA, pero lleva un documento irlandés que acredite tu residencia en Irlanda (a partir de 16 años)"],
+          ["Turista de vacaciones en Irlanda que sigue hacia Irlanda del Norte o Gran Bretaña", "Necesitas ETA si tu nacionalidad la requiere"],
+          ["Residente en Irlanda que vuela al Reino Unido desde fuera de la Common Travel Area", "Necesitas ETA si tu nacionalidad la requiere"],
+          ["Nacionalidad que necesita visado para el Reino Unido", "Un visado británico (o un visado del British-Irish Visa Scheme), no una ETA"],
+        ] } },
+      ] },
+      { h: "Sin controles fronterizos no significa sin ETA", blocks: [
+        "El Reino Unido, Irlanda, Jersey, Guernsey y la Isla de Man forman la Common Travel Area (CTA, zona común de viaje). GOV.UK indica que en la frontera terrestre entre Irlanda e Irlanda del Norte nunca pasarás un control de inmigración.",
+        "Eso se refiere a los controles, no a la autorización. En su ficha informativa sobre la ETA (abril de 2026), el Home Office explica que todas las personas que llegan al Reino Unido, incluidas las que entran en Irlanda del Norte, deben hacerlo conforme a las normas de inmigración británicas, lo que incluye obtener la ETA si la necesitan.",
+        "Las páginas de GOV.UK sobre la ETA no mencionan Irlanda del Norte por separado. Describen la ETA como autorización para viajar al Reino Unido, Jersey, Guernsey o la Isla de Man, e Irlanda del Norte forma parte del Reino Unido.",
+      ] },
+      { h: "Si vives en Irlanda", blocks: [
+        "Según GOV.UK, no necesitas ETA si eres de un país que normalmente la necesitaría y entras en el Reino Unido desde Irlanda, Guernsey, Jersey o la Isla de Man. A partir de 16 años, lleva uno de estos documentos:",
+        { ul: [
+          "Permiso de conducir irlandés o permiso de aprendizaje irlandés (Irish learner permit)",
+          "Medical card o GP visit card",
+          "Tarjeta Sanitaria Europea",
+          "Irish Residence Permit (permiso de residencia irlandés) o Permanent Residence Certificate",
+          "National Age Card o tarjeta de identidad diplomática",
+        ] },
+        "El documento tiene que ser un original expedido por el Gobierno irlandés y estar vigente en el momento del viaje. Los menores de 16 años no necesitan acreditar que viven en Irlanda.",
+        "La excepción solo se aplica a los viajes dentro de la CTA. La guía del Home Office indica que las personas de nacionalidades exentas de visado que viven en Irlanda deben obtener la ETA para viajar al Reino Unido desde fuera de la CTA; por ejemplo, en un vuelo de Madrid a Londres.",
+        "Si tu nacionalidad necesita visado para el Reino Unido, vivir en Irlanda no cambia nada: necesitas un visado antes de viajar al Reino Unido. Los visados expedidos por Irlanda no valen para el Reino Unido, salvo los del British-Irish Visa Scheme (BIVS).",
+      ] },
+      { h: "Ciudadanos irlandeses", blocks: [
+        "Los ciudadanos irlandeses no necesitan ETA. GOV.UK añade que quien tiene doble nacionalidad irlandesa (o británica) no puede obtener una ETA y viaja con el pasaporte irlandés o británico. Gracias a la CTA, los ciudadanos irlandeses pueden vivir, trabajar y estudiar en el Reino Unido, y los británicos en Irlanda.",
+        "El Gobierno irlandés (Department of Foreign Affairs) indica que los ciudadanos irlandeses y británicos no están obligados a llevar pasaporte cuando viajan dentro de la CTA, aunque las aerolíneas suelen exigirlo para embarcar.",
+      ] },
+      { h: "Si continúas del Reino Unido a Irlanda", blocks: [
+        "La ETA UK es una autorización para viajar al Reino Unido y a las Dependencias de la Corona. Irlanda tiene sus propias normas de inmigración. El Department of Foreign Affairs irlandés indica que los nacionales de fuera del EEE deben llevar un documento de viaje válido y, si se les exige, un visado de entrada o de tránsito irlandés. Consulta el Irish Immigration Service antes de viajar.",
+      ] },
+      { h: "Lo que las fuentes oficiales no aclaran", blocks: [
+        { note: "GOV.UK no describe qué controles se hacen, si es que se hace alguno, a los visitantes que pasan por carretera de Irlanda a Irlanda del Norte. Lo que sí deja claro es que la obligación de tener la ETA se mantiene. Si tu caso no aparece aquí, utiliza el webchat de GOV.UK para consultas sobre la ETA o la herramienta [Check if you need a UK visa](https://www.gov.uk/check-uk-visa)." },
+      ] },
+    ],
+    faq: [
+      { q: "¿Necesito la ETA para ir en coche de Dublín a Belfast?", a: "Sí, si tu nacionalidad necesita ETA y no vives en Irlanda; es el caso de los ciudadanos españoles. En la frontera terrestre no hay controles de inmigración, pero el Home Office indica que quien entra en Irlanda del Norte debe cumplir las normas de inmigración británicas, incluida la ETA si la necesita." },
+      { q: "Vivo en Irlanda. ¿Necesito la ETA UK?", a: "No cuando viajas al Reino Unido desde Irlanda, Jersey, Guernsey o la Isla de Man, si resides legalmente en Irlanda y llevas un documento irlandés original, como el Irish Residence Permit o el permiso de conducir irlandés (a partir de 16 años). Sí la necesitas si viajas al Reino Unido desde fuera de la Common Travel Area." },
+      { q: "¿Los ciudadanos irlandeses necesitan la ETA UK?", a: "No. Los ciudadanos irlandeses no necesitan ETA. Si tienes la nacionalidad irlandesa y otra más, GOV.UK indica que no puedes obtener una ETA: viaja con tu pasaporte irlandés vigente." },
+      { q: "¿La ETA UK me sirve para entrar en Irlanda?", a: "Ninguna fuente oficial lo dice. La ETA cubre el Reino Unido, Jersey, Guernsey y la Isla de Man; la entrada en Irlanda se rige por las normas irlandesas. Consulta el Irish Immigration Service." },
+    ],
+    sources: [
+      { label: "GOV.UK – When you do not need an ETA (incluye residentes en Irlanda)", url: "https://www.gov.uk/eta/when-not-need-eta" },
+      { label: "Home Office – ETA factsheet, abril de 2026 (Irlanda del Norte)", url: "https://homeofficemedia.blog.gov.uk/electronic-travel-authorisation-eta-factsheet-april-2026/" },
+      { label: "GOV.UK – Travelling to the UK from Ireland, Isle of Man, Guernsey or Jersey", url: "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey" },
+      { label: "GOV.UK – ETA: Irish resident exemption (guía para tramitadores)", url: "https://www.gov.uk/government/publications/electronic-travel-authorisation-irish-resident-exemption-caseworker-guidance" },
+      { label: "Gobierno de Irlanda (DFA) – Brexit and You: Northern Ireland", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-and-you-northern-ireland/" },
+      { label: "Gobierno de Irlanda (DFA) – Brexit: Frequently Raised Topics", url: "https://www.gov.ie/en/department-of-foreign-affairs/publications/brexit-frequently-raised-topics/" },
+      { label: "Irish Immigration Service", url: "https://www.irishimmigration.ie/" },
+    ],
+    checked: "2026-12-08",
+  },
+
   "transit": {
     slug: "transito-por-el-reino-unido",
     group: "eta",
