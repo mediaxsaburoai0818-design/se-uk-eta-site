@@ -50,8 +50,8 @@ export default function RequiredDocuments() {
               <h3 className="font-bold text-[#022444] mb-2">2. Ansiktsbild (selfie)</h3>
               <ul className="list-disc list-inside space-y-1 text-sm text-gray-600">
                 <li>Tas under ansökan i appen</li>
-                <li>Bra belysning, neutral bakgrund</li>
-                <li>Utan glasögon och huvudbonad</li>
+                <li>Bra belysning, enfärgad ljus bakgrund</li>
+                <li>Inga glasögon om du inte måste (aldrig solglasögon eller tonade glas); ingen huvudbonad utom av religiösa eller medicinska skäl</li>
                 <li>Hela ansiktet ska synas</li>
               </ul>
             </div>
